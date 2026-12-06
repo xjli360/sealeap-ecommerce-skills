@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify POS 多门店采购、发票与实收核对"
+  short_description: "把采购单、发票和各门店实收对齐到零售单位，查找成本和价签差异"
+  default_prompt: "使用 $sealeap-shopify-pos-invoice-receiving，根据我提供的脱敏数据完成Shopify POS 多门店采购、发票与实收核对，给出逐项依据及未决差异。"

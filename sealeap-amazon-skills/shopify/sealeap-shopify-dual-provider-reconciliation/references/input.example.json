@@ -1,0 +1,66 @@
+{
+  "events": [
+    {
+      "provider": "Third",
+      "currency": "USD",
+      "event_id": "F1",
+      "kind": "failed",
+      "amount": "100",
+      "payout_id": null,
+      "order": "O1"
+    },
+    {
+      "provider": "SP",
+      "currency": "USD",
+      "event_id": "C1",
+      "kind": "capture",
+      "amount": "100",
+      "payout_id": "P1",
+      "order": "O1"
+    },
+    {
+      "provider": "SP",
+      "currency": "USD",
+      "event_id": "C1",
+      "kind": "capture",
+      "amount": "100",
+      "payout_id": "P1",
+      "order": "O1"
+    },
+    {
+      "provider": "SP",
+      "currency": "USD",
+      "event_id": "fee1",
+      "kind": "withheld_fee",
+      "amount": "4.25",
+      "payout_id": "P1",
+      "order": "O1"
+    },
+    {
+      "provider": "SP",
+      "currency": "USD",
+      "event_id": "R1",
+      "kind": "refund",
+      "amount": "10",
+      "payout_id": "P2",
+      "order": "O1",
+      "parent_capture_event_id": "C1"
+    }
+  ],
+  "payouts": [
+    {
+      "provider": "SP",
+      "currency": "USD",
+      "payout_id": "P1",
+      "statement_net": "95.75",
+      "bank_net": "95.75"
+    },
+    {
+      "provider": "SP",
+      "currency": "USD",
+      "payout_id": "P2",
+      "statement_net": "-10",
+      "bank_net": null
+    }
+  ]
+}

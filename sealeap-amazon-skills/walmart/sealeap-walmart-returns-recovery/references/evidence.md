@@ -32,3 +32,11 @@ R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计
 - R126：[Walmart美国自发货退货政策](https://marketplacelearn.walmart.com/guides/Policies%20%26%20standards/Orders%20%26%20returns/returns-policy)。读取范围：官方索引可见内容，完整条款待核。
 
 本轮补充 R 与 M，不增加个人来源或互动证据；详细适用范围和验收分支见 [美国节日退货与跨年现金](policy-20261016.md)。
+
+## 2026-12-06 增补
+
+官方资料核对日期为 2026-12-06。
+
+- R135 [Walmart WFS 停用 Returned to Seller 报表](https://marketplacelearn.walmart.com/releasenotes/wfs-returned-to-seller-report-retired)。核读官方正文相关章节。退回卖家信息改取 Customer Returns。
+
+- R136 [Walmart Customer Returns 报表字段](https://marketplacelearn.walmart.com/guides/Walmart%2520Fulfillment%2520Services%2520%28WFS%29/WFS%2520basics/wfs-reports-customer-returns)。核读官方正文相关章节。RMA 行、RTV 处置、运单、数量及历史覆盖。

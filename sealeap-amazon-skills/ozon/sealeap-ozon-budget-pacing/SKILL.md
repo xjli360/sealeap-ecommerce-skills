@@ -5,6 +5,8 @@ description: 用于利用 MPstats 需求走势与商品贡献分配 OZON 广告�
 
 # OZON 预算节奏与商品分配
 
+处理「OZON 提现、推广额度与投放中断情景」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
+
 ## 任务与输入
 
 利用 MPstats 需求走势与商品贡献分配 OZON 广告预算。必要输入：已授权总预算、风险上限、活动起始日、可售库存、按SKU成熟表现。

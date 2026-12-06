@@ -40,3 +40,15 @@ R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计
 - A14：商业内容应核音乐用途权利；平台商用曲库授权不能自动扩展到其他平台，素材合作还应核品牌许可要求。 限制：不把热门音乐一概判不能使用，也不把曲库里的所有音频当无限制版权素材；按具体地区、用途、期限、投放与转发范围核查。
 
 - R40：[TikTok商用音乐库](https://ads.tiktok.com/help/article/commercial-music-library?lang=en)。商业内容核对CML或独立许可；一般音乐库和其他用户原声不能自动作为商用授权。
+
+## 2026-12-06 增补
+
+按单条材料核验传播量。案例只支持适用情境；操作流程、工作表与练习为 SeaLeap 独立编写。
+
+| 编号 | 渠道与互动区间 | 核读范围 |
+| --- | --- | --- |
+| DE09 | YouTube，浏览／播放 1,000–9,999 | 核读视频的相关自动字幕片段。 |
+
+官方资料核对日期为 2026-12-06。
+
+- R145 [TikTok GMV Max 素材供给与授权](https://ads.tiktok.com/resources/help/article/best-practices-for-increasing-creative-supply-in-product-gmv-max?lang=en)。核读官方正文相关章节。帮助中心正文，功能按市场核验。

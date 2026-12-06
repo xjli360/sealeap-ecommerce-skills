@@ -1,0 +1,13 @@
+{
+  "mode": "growth_7d",
+  "currency": "USD",
+  "account_timezone": "America/Los_Angeles",
+  "campaign_id": "SYN-W",
+  "eligibility": "confirmed",
+  "window_complete": true,
+  "spend": "1200",
+  "gmv": "4500",
+  "target": "5",
+  "reported_final_roi": "3.75",
+  "growth_investment": "100"
+}

@@ -1,0 +1,23 @@
+{
+  "mode": "daily",
+  "currency": "USD",
+  "account_timezone": "America/Los_Angeles",
+  "window_date": "2026-11-20",
+  "campaign_id": "SYN-A",
+  "eligibility": "confirmed",
+  "window_complete": true,
+  "spend": "60",
+  "orders": 21,
+  "hours": [
+    {
+      "hour": "2026-11-20T10:00:00-08:00",
+      "gmv": "200",
+      "lowest_target": "10"
+    },
+    {
+      "hour": "2026-11-20T11:00:00-08:00",
+      "gmv": "100",
+      "lowest_target": "5"
+    }
+  ]
+}

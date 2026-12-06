@@ -1,0 +1,4 @@
+interface:
+  display_name: "Walmart 美国站终止经营后的最终结算核对"
+  short_description: "按终止通知和结算明细核对冻结款、扣费、仓储及最后银行到账"
+  default_prompt: "使用 $sealeap-walmart-final-settlement-audit，根据我提供的脱敏数据完成Walmart 美国站终止经营后的最终结算核对，给出逐项依据及未决差异。"

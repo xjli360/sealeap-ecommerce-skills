@@ -54,6 +54,7 @@ allowed_hosts = {"github.com", "img.shields.io", "sealeap.cn", "help.shopify.com
     "global-selling.mercadolibre.com", "sellers.mercadolibre.com", "mpstats.io", "wiki.mpstats.io", "global-help.ozon.com", "sell.wayfair.com", "www.aboutwayfair.com", "developer.wayfair.io"}
 allowed_hosts.update({"developers.google.com", "seller.tiktokglobalshop.com",
     "developers.mercadolibre.com.ar", "seller.ozon.kz"})
+allowed_hosts.update({"changelog.shopify.com", "help.pinterest.com", "seller-us.tiktok.com", "seller.ozon.ru", "vendedores.mercadolibre.com.ar", "vendedores.mercadolibre.com.mx"})
 allowed_github = ("https://github.com/xjli360/sealeap-ecommerce-skills",
     "https://github.com/xjli360/sealeap-amazon-skills",
     "https://github.com/xjli360/awesome-design-md-ecommerce",

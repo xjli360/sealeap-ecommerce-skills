@@ -28,3 +28,16 @@
 R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计入互动来源数量。单次查阅不保证长期有效。
 
 许可见本Skill附带的 [MIT文本](../LICENSE)。
+
+## 2026-12-06 增补
+
+按单条材料核验传播量。案例只支持适用情境；操作流程、工作表与练习为 SeaLeap 独立编写。
+
+| 编号 | 渠道与互动区间 | 核读范围 |
+| --- | --- | --- |
+| DE04 | Shopify Community，评论 20–49 | 核读原帖与公开跟进回复。 |
+| DE05 | Shopify Community，浏览／播放 1,000–9,999 | 核读原帖与公开跟进回复。 |
+
+官方资料核对日期为 2026-12-06。
+
+- R141 [Shopify 运费设置](https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates/setting-up-shipping-rates)。核读官方正文相关章节。帮助中心正文。

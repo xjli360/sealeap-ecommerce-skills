@@ -42,3 +42,16 @@ R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计
 - R127：[TikTok欧盟九月政策更新索引](https://seller.tiktokglobalshop.com/university/new-policies?identity=1&page=2)。读取范围：官方索引可见内容，完整条款待核。
 
 本轮补充 R 与 M，不增加个人来源或互动证据；详细适用范围和验收分支见 [欧盟账期与现金情景核验](policy-20261016.md)。
+
+## 2026-12-06 增补
+
+按单条材料核验传播量。案例只支持适用情境；操作流程、工作表与练习为 SeaLeap 独立编写。
+
+| 编号 | 渠道与互动区间 | 核读范围 |
+| --- | --- | --- |
+| DE10 | YouTube，浏览／播放 10,000+ | 核读视频的相关自动字幕片段。 |
+| DE09 | YouTube，浏览／播放 1,000–9,999 | 核读视频的相关自动字幕片段。 |
+
+官方资料核对日期为 2026-12-06。
+
+- R146 [TikTok Product GMV Max](https://ads.tiktok.com/resources/help/article/about-product-gmv-max)。核读官方正文相关章节。官方帮助；经营贡献另行核算。

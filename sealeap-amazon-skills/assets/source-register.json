@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "created_on": "2026-09-23",
-  "edition": "v8",
+  "edition": "2026-12-06-operations-refresh",
   "sources": [
     {
       "id": "S01",
@@ -1811,7 +1811,341 @@
         "sealeap-wayfair-weekly-diagnostics",
         "sealeap-wayfair-promotion-economics"
       ]
+    },
+    {
+      "id": "DE01",
+      "platform": "etsy",
+      "channel": "Reddit",
+      "observed_on": "2026-12-06",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "100+"
+      },
+      "content_coverage": "核读当事人原帖或后续更新。",
+      "quality_scope": "Etsy 原创、真实商品照片及 AI 使用核查",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-etsy-originality-pod",
+        "sealeap-etsy-digital-products",
+        "sealeap-etsy-listing-visuals"
+      ]
+    },
+    {
+      "id": "DE02",
+      "platform": "etsy",
+      "channel": "Reddit",
+      "observed_on": "2026-12-06",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "100+"
+      },
+      "content_coverage": "核读当事人原帖或后续更新。",
+      "quality_scope": "Etsy 原创、真实商品照片及 AI 使用核查",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-etsy-originality-pod",
+        "sealeap-etsy-digital-products",
+        "sealeap-etsy-listing-visuals"
+      ]
+    },
+    {
+      "id": "DE03",
+      "platform": "etsy",
+      "channel": "YouTube",
+      "observed_on": "2026-12-06",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "10,000+"
+      },
+      "content_coverage": "核读视频的相关自动字幕片段。",
+      "quality_scope": "Etsy 原创、真实商品照片及 AI 使用核查",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-etsy-originality-pod",
+        "sealeap-etsy-digital-products",
+        "sealeap-etsy-listing-visuals"
+      ]
+    },
+    {
+      "id": "DE04",
+      "platform": "shopify",
+      "channel": "Shopify Community",
+      "observed_on": "2026-12-06",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读原帖与公开跟进回复。",
+      "quality_scope": "加购提示、购物车打开与目的国运费的分段验收",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "DE05",
+      "platform": "shopify",
+      "channel": "Shopify Community",
+      "observed_on": "2026-12-06",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读原帖与公开跟进回复。",
+      "quality_scope": "加购提示、购物车打开与目的国运费的分段验收",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "DE06",
+      "platform": "shopify",
+      "channel": "Shopify Community",
+      "observed_on": "2026-12-06",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读原帖与公开跟进回复。",
+      "quality_scope": "Shopify POS 多门店采购、发票与实收核对",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-pos-invoice-receiving"
+      ]
+    },
+    {
+      "id": "DE07",
+      "platform": "etsy",
+      "channel": "Reddit",
+      "observed_on": "2026-12-06",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "50–99"
+      },
+      "content_coverage": "核读当事人原帖或后续更新。",
+      "quality_scope": "Etsy 大宗现货订单的退货资格与现金影响",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-etsy-custom-orders"
+      ]
+    },
+    {
+      "id": "DE08",
+      "platform": "ebay",
+      "channel": "YouTube",
+      "observed_on": "2026-12-06",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "10,000+"
+      },
+      "content_coverage": "核读视频的相关自动字幕片段。",
+      "quality_scope": "二手货可比供给的消化天数",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ebay-sold-comps"
+      ]
+    },
+    {
+      "id": "DE09",
+      "platform": "tiktokshop",
+      "channel": "YouTube",
+      "observed_on": "2026-12-06",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读视频的相关自动字幕片段。",
+      "quality_scope": "达人素材的合同权限与广告后台入池验收；自播、达人及付费助推的同 SKU 贡献比较",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-creator-brief-rights",
+        "sealeap-tiktokshop-live-assortment",
+        "sealeap-tiktokshop-unit-economics"
+      ]
+    },
+    {
+      "id": "DE10",
+      "platform": "tiktokshop",
+      "channel": "YouTube",
+      "observed_on": "2026-12-06",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "10,000+"
+      },
+      "content_coverage": "核读视频的相关自动字幕片段。",
+      "quality_scope": "自播、达人及付费助推的同 SKU 贡献比较",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-live-assortment",
+        "sealeap-tiktokshop-unit-economics"
+      ]
+    },
+    {
+      "id": "DE11",
+      "platform": "mercadolibre",
+      "channel": "YouTube",
+      "observed_on": "2026-12-06",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读视频的相关自动字幕片段。",
+      "quality_scope": "美客多墨西哥促销卡逐 SKU 生效核查",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-mercadolibre-promotion-net-proceeds"
+      ]
+    },
+    {
+      "id": "DE12",
+      "platform": "mercadolibre",
+      "channel": "Reddit",
+      "observed_on": "2026-12-06",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "50–99"
+      },
+      "content_coverage": "核读当事人原帖或后续更新。",
+      "quality_scope": "美客多阿根廷单笔模拟与月账单的归属差异",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-mercadolibre-payment-fee-reconciliation"
+      ]
+    },
+    {
+      "id": "DE13",
+      "platform": "ozon",
+      "channel": "YouTube",
+      "observed_on": "2026-12-06",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读视频的相关自动字幕片段。",
+      "quality_scope": "OZON 提现、推广额度与投放中断情景",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-budget-pacing"
+      ]
+    },
+    {
+      "id": "DE14",
+      "platform": "ozon",
+      "channel": "公开行业频道",
+      "observed_on": "2026-12-06",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开消息正文。",
+      "quality_scope": "OZON 提现、推广额度与投放中断情景",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-budget-pacing"
+      ]
+    },
+    {
+      "id": "DE15",
+      "platform": "ozon",
+      "channel": "公开行业频道",
+      "observed_on": "2026-12-06",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开消息正文。",
+      "quality_scope": "OZON 提现、推广额度与投放中断情景",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-budget-pacing"
+      ]
+    },
+    {
+      "id": "DE16",
+      "platform": "ozon",
+      "channel": "公开行业频道",
+      "observed_on": "2026-12-06",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开消息正文。",
+      "quality_scope": "OZON 新旧订单折扣与服务费并列结算",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-settlement-audit",
+        "sealeap-ozon-unit-economics"
+      ]
+    },
+    {
+      "id": "DE17",
+      "platform": "ozon",
+      "channel": "YouTube",
+      "observed_on": "2026-12-06",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读视频的相关自动字幕片段。",
+      "quality_scope": "OZON 新旧订单折扣与服务费并列结算",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-settlement-audit",
+        "sealeap-ozon-unit-economics"
+      ]
+    },
+    {
+      "id": "DE18",
+      "platform": "walmart",
+      "channel": "Reddit",
+      "observed_on": "2026-12-06",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "50–99"
+      },
+      "content_coverage": "核读当事人原帖或后续更新。",
+      "quality_scope": "Walmart 美国站终止经营后的最终结算核对",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-walmart-final-settlement-audit"
+      ]
+    },
+    {
+      "id": "DE19",
+      "platform": "etsy",
+      "channel": "YouTube",
+      "observed_on": "2026-12-06",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读视频的相关自动字幕片段。",
+      "quality_scope": "Etsy 的 Pinterest 素材批量验收与站外访问核对",
+      "limitations": "只支持该样本中的问题或方法；身份、原帖与精确计数留在私有审阅记录，经营效果未经店铺实测。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-etsy-brand-content"
+      ]
     }
   ],
-  "updated_on": "2026-09-29"
+  "updated_on": "2026-12-06"
 }

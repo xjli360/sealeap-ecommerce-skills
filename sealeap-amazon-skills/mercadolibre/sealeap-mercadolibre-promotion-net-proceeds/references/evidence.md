@@ -29,3 +29,17 @@
 - R128：[美客多B2B百分比多件价](https://developers.mercadolibre.com.ar/es_ar/validador-de-publicaciones/pxq-porcentaje-b2b)。读取范围：官方索引可见内容，完整条款待核。
 
 本轮补充 R 与 M，不增加个人来源或互动证据；详细适用范围和验收分支见 [B2B多件价迁移前核验](policy-20261016.md)。
+
+## 2026-12-06 增补
+
+按单条材料核验传播量。案例只支持适用情境；操作流程、工作表与练习为 SeaLeap 独立编写。
+
+| 编号 | 渠道与互动区间 | 核读范围 |
+| --- | --- | --- |
+| DE11 | YouTube，浏览／播放 1,000–9,999 | 核读视频的相关自动字幕片段。 |
+
+另核美客多官方卖家讲解的西语字幕，单列为平台演示。
+
+官方资料核对日期为 2026-12-06。
+
+- R147 [美客多墨西哥促销列表](https://vendedores.mercadolibre.com.mx/nota/consulta-y-gestiona-tus-ofertas-desde-el-listado-de-promociones)。可见官方索引摘录。官方索引，另核官方演示字幕。

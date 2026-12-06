@@ -1,8 +1,8 @@
 # SeaLeap 八平台技能目录
 
-195个可独立复制的Skill；综合入口用于多环节评审，专项入口用于明确任务。
+198个可独立复制的Skill；综合入口用于多环节评审，专项入口用于明确任务。
 
-## shopify · 28 Skills
+## shopify · 30 Skills
 
 | Skill | 方向 | 定位 |
 | --- | --- | --- |
@@ -34,6 +34,8 @@
 | [Shopify 边际收益与预算方案评审](shopify/sealeap-shopify-marginal-budget-review/SKILL.md) | 广告 | 专项任务 |
 | [Shopify 站内筛选与买家结果验收](shopify/sealeap-shopify-storefront-filter-audit/SKILL.md) | 运营 | 专项任务 |
 | [Shopify AI销售渠道可售与数据验收](shopify/sealeap-shopify-agentic-storefront-audit/SKILL.md) | 运营 | 专项任务 |
+| [Shopify 双支付处理商订单与打款对账](shopify/sealeap-shopify-dual-provider-reconciliation/SKILL.md) | 运营 | 专项任务 |
+| [Shopify POS 多门店采购、发票与实收核对](shopify/sealeap-shopify-pos-invoice-receiving/SKILL.md) | 运营 | 专项任务 |
 
 ## etsy · 23 Skills
 
@@ -118,7 +120,7 @@
 | [TikTok Shop 商用音乐与跨平台素材验收](tiktokshop/sealeap-tiktokshop-commercial-audio-clearance/SKILL.md) | 运营 | 专项任务 |
 | [TikTok Shop 视频挂链与失效商品验收](tiktokshop/sealeap-tiktokshop-product-link-validation/SKILL.md) | 运营 | 专项任务 |
 
-## walmart · 24 Skills
+## walmart · 25 Skills
 
 | Skill | 方向 | 定位 |
 | --- | --- | --- |
@@ -146,6 +148,7 @@
 | [Walmart WFS 箱内明细与数量核对](walmart/sealeap-walmart-wfs-box-reconciliation/SKILL.md) | 运营 | 专项任务 |
 | [Walmart WFS 收货差异与处理准备](walmart/sealeap-walmart-wfs-receiving-resolution/SKILL.md) | 运营 | 专项任务 |
 | [Walmart 官方评价计划资格与预算](walmart/sealeap-walmart-review-program-planning/SKILL.md) | 运营 | 专项任务 |
+| [Walmart 美国站终止经营后的最终结算核对](walmart/sealeap-walmart-final-settlement-audit/SKILL.md) | 运营 | 专项任务 |
 
 ## mercadolibre · 25 Skills
 

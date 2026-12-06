@@ -1,0 +1,337 @@
+{
+  "checked_on": "2026-12-06",
+  "basis": "平台资料与独立经营流程，案例与规则分别登记。",
+  "rules": [
+    {
+      "id": "R132",
+      "title": "Etsy 商品图片正式要求",
+      "url": "https://www.etsy.com/legal/policy/listing-image-requirements/253962679005",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "真实商品照片、POD、数字商品、定制及网格图样例外",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-etsy-originality-pod",
+        "sealeap-etsy-digital-products",
+        "sealeap-etsy-listing-visuals"
+      ]
+    },
+    {
+      "id": "R133",
+      "title": "Etsy 对 AI 使用的更新",
+      "url": "https://www.etsy.com/seller-handbook/article/1522733284810",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "功能性教程、艺术创作披露和计划执法阶段",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-etsy-originality-pod",
+        "sealeap-etsy-digital-products",
+        "sealeap-etsy-listing-visuals"
+      ]
+    },
+    {
+      "id": "R134",
+      "title": "TikTok Shop 美国节日活动与退货",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=26854147802894",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "太平洋时间的交易和退货窗口、拍卖及类目、二维码有效期",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-tiktokshop-returns-feedback"
+      ]
+    },
+    {
+      "id": "R135",
+      "title": "Walmart WFS 停用 Returned to Seller 报表",
+      "url": "https://marketplacelearn.walmart.com/releasenotes/wfs-returned-to-seller-report-retired",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "退回卖家信息改取 Customer Returns",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-walmart-returns-recovery"
+      ]
+    },
+    {
+      "id": "R136",
+      "title": "Walmart Customer Returns 报表字段",
+      "url": "https://marketplacelearn.walmart.com/guides/Walmart%2520Fulfillment%2520Services%2520%28WFS%29/WFS%2520basics/wfs-reports-customer-returns",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "RMA 行、RTV 处置、运单、数量及历史覆盖",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-walmart-returns-recovery"
+      ]
+    },
+    {
+      "id": "R137",
+      "title": "Shopify 双处理商发布说明",
+      "url": "https://changelog.shopify.com/posts/add-shopify-payments-alongside-your-third-party-payment-provider",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "直接第三方处理商与 Shopify Payments 并行",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-shopify-dual-provider-reconciliation"
+      ]
+    },
+    {
+      "id": "R138",
+      "title": "Shopify 双处理商资格、路由和费用",
+      "url": "https://help.shopify.com/en/manual/payments/shopify-payments/using-shopify-payments-with-a-third-party-provider",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "卡支付重试、钱包、续扣、地区资格和 1.25% 附加费",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-shopify-dual-provider-reconciliation"
+      ]
+    },
+    {
+      "id": "R139",
+      "title": "TikTok GMV Max 日 ROI 保护",
+      "url": "https://ads.tiktok.com/resources/help/article/about-roi-protection-for-gmv-max-campaigns?lang=en",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "日订单、小时目标、失格动作及预计广告金公式",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-tiktokshop-gmvmax-testing"
+      ]
+    },
+    {
+      "id": "R140",
+      "title": "TikTok Growth autopilot 七日保护",
+      "url": "https://ads.tiktok.com/resources/help/article/about-product-gmv-max-growth-autopilot-roi-protection-and-compensation-rules?lang=en",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "七日稳定条件、探索预算与补偿公式",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-tiktokshop-gmvmax-testing"
+      ]
+    },
+    {
+      "id": "R141",
+      "title": "Shopify 运费设置",
+      "url": "https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates/setting-up-shipping-rates",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "帮助中心正文",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "R142",
+      "title": "Shopify 分批接收采购单库存",
+      "url": "https://help.shopify.com/en/manual/inventory-and-locations/purchase-orders/creating-inventory-transfers",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "帮助中心正文",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-shopify-pos-invoice-receiving"
+      ]
+    },
+    {
+      "id": "R143",
+      "title": "Etsy 每个商品的退货政策",
+      "url": "https://help.etsy.com/hc/en-us/articles/7869401615255-How-do-I-Set-Return-Policies-on-My-Listings",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "帮助中心正文；各地消费者权利另核",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-etsy-custom-orders"
+      ]
+    },
+    {
+      "id": "R144",
+      "title": "eBay Product Research",
+      "url": "https://www.ebay.com/sellercenter/growth/ebay-research-tools",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "卖家中心；供给消化天数是原创情景测算",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-ebay-sold-comps"
+      ]
+    },
+    {
+      "id": "R145",
+      "title": "TikTok GMV Max 素材供给与授权",
+      "url": "https://ads.tiktok.com/resources/help/article/best-practices-for-increasing-creative-supply-in-product-gmv-max?lang=en",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "帮助中心正文，功能按市场核验",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-tiktokshop-creator-brief-rights"
+      ]
+    },
+    {
+      "id": "R146",
+      "title": "TikTok Product GMV Max",
+      "url": "https://ads.tiktok.com/resources/help/article/about-product-gmv-max",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "官方帮助；经营贡献另行核算",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-tiktokshop-live-assortment",
+        "sealeap-tiktokshop-unit-economics"
+      ]
+    },
+    {
+      "id": "R147",
+      "title": "美客多墨西哥促销列表",
+      "url": "https://vendedores.mercadolibre.com.mx/nota/consulta-y-gestiona-tus-ofertas-desde-el-listado-de-promociones",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_index",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "官方索引，另核官方演示字幕",
+      "limitations": "仅核官方索引可见部分，后台字段或具体金额仍待账户复核。",
+      "used_by": [
+        "sealeap-mercadolibre-promotion-net-proceeds"
+      ]
+    },
+    {
+      "id": "R148",
+      "title": "美客多阿根廷 Mi Página",
+      "url": "https://vendedores.mercadolibre.com.ar/nota/disena-tu-pagina-dentro-de-mercado-libre?suScope=prod",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_index",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "官方索引；具体定价和启停需账户核验",
+      "limitations": "仅核官方索引可见部分，后台字段或具体金额仍待账户复核。",
+      "used_by": [
+        "sealeap-mercadolibre-payment-fee-reconciliation"
+      ]
+    },
+    {
+      "id": "R149",
+      "title": "美客多阿根廷销售费用模拟器",
+      "url": "https://developers.mercadolibre.com.ar/es_ar/comision-por-vender",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_index",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "费用模拟受站点、物流、类目、数量等输入影响",
+      "limitations": "仅核官方索引可见部分，后台字段或具体金额仍待账户复核。",
+      "used_by": [
+        "sealeap-mercadolibre-payment-fee-reconciliation"
+      ]
+    },
+    {
+      "id": "R150",
+      "title": "OZON 俄罗斯站推广额度条款",
+      "url": "https://seller.ozon.ru/media/news/novoe-v-dogovore-nesnizhaemyj-ostatok-i-pereimenovanie-servisov/",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "官方正文；2026 年 12 月 1 日版本",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-ozon-budget-pacing"
+      ]
+    },
+    {
+      "id": "R151",
+      "title": "OZON 12 月起服务费用计算",
+      "url": "https://seller.ozon.ru/media/news/s-1-dekabrja-schitaem-uslugi-po-novomu/",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "官方正文；按新订单进入时间分界",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-ozon-settlement-audit",
+        "sealeap-ozon-unit-economics"
+      ]
+    },
+    {
+      "id": "R152",
+      "title": "Walmart US 最终结算政策",
+      "url": "https://marketplacelearn.walmart.com/guides/final-settlement-payout-policy",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "官方正文；案件决定取决于具体原因",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-walmart-final-settlement-audit"
+      ]
+    },
+    {
+      "id": "R153",
+      "title": "Walmart 付款活动",
+      "url": "https://marketplacelearn.walmart.com/guides/Taxes%20%26%20payments/Payments/Payment-activities",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "结算与付款记录",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-walmart-final-settlement-audit"
+      ]
+    },
+    {
+      "id": "R154",
+      "title": "Pinterest 单个 Pin 的统计",
+      "url": "https://help.pinterest.com/en/business/article/pin-stats",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "帮助中心正文；流出点击与店内访问分列",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-etsy-brand-content"
+      ]
+    },
+    {
+      "id": "R155",
+      "title": "Etsy Shop Stats",
+      "url": "https://help.etsy.com/hc/en-us/articles/115015774268-How-to-Use-Etsy-Stats-for-Your-Shop",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "version_note": "2026-12-06 公开核验快照，执行前复核目标市场及版本。",
+      "coverage": "店铺访问和来源数据的口径",
+      "limitations": "按站点、计划、账户资格和实际导出复核。",
+      "used_by": [
+        "sealeap-etsy-brand-content"
+      ]
+    },
+    {
+      "id": "R156",
+      "title": "Shopify 账单中的第三方交易费",
+      "url": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/third-party-charges/third-party-transaction-fees",
+      "checked_on": "2026-12-06",
+      "read_scope": "official_body",
+      "coverage": "第三方交易费计算与账单列项",
+      "version_note": "与并行支付规则配合核对",
+      "limitations": "以实际计划、支付方式、账户账单为准。",
+      "used_by": [
+        "sealeap-shopify-dual-provider-reconciliation"
+      ]
+    }
+  ]
+}

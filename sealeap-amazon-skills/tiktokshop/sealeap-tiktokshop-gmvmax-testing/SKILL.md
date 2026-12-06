@@ -1,9 +1,11 @@
 ---
 name: sealeap-tiktokshop-gmvmax-testing
-description: TikTok Shop GMV Max 目标与预算实验。用于GMV Max低消耗、目标ROI、素材供给和有限放量；交付诊断表。不替代跨环节经营总诊断。
+description: TikTok Shop GMV Max 目标与预算实验。用于 GMV Max 低消耗、目标 ROI、素材供给、有限放量及按日或 Growth autopilot 七日复核 ROI 保护广告金；交付诊断表。不替代跨环节经营总诊断。
 ---
 
 # TikTok Shop GMV Max 目标与预算实验
+
+处理「GMV Max 按模式核验 ROI 保护广告金」时，使用[专项工作表与验收案例](references/operations-20261206.md)。
 
 ## 任务与输入
 
@@ -25,3 +27,7 @@ description: TikTok Shop GMV Max 目标与预算实验。用于GMV Max低消耗�
 ## 执行范围
 
 经营步骤和案例为M（模型综合），不是来源的实测收益或平台保证。工具不可用时交付方案和数据需求，不伪造后台结果。仅执行用户已授权动作；投放、采购、发布、寄样及联系他人须在实际授权范围内，已有授权不重复索取。执行后核对实际状态，不把提交成功当结果已生效。
+
+## 离线计算
+
+在 Skill 目录运行 `python3 scripts/roi_credit.py references/input.example.json`。使用[输入字段与样例](references/calculation.md)替换为自己的脱敏数据。

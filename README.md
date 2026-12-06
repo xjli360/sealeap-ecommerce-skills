@@ -6,7 +6,7 @@
   <p>
     <a href="https://sealeap.cn/"><img src="https://img.shields.io/badge/Website-sealeap.cn-0ea5e9?style=for-the-badge" alt="SeaLeap 官网" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge" alt="MIT License" /></a>
-    <img src="https://img.shields.io/badge/Skills-195-00a8e1?style=for-the-badge" alt="195 Skills" />
+    <img src="https://img.shields.io/badge/Skills-198-00a8e1?style=for-the-badge" alt="198 Skills" />
     <img src="https://img.shields.io/badge/Platforms-8-8b5cf6?style=for-the-badge" alt="8 Platforms" />
     <img src="https://img.shields.io/badge/Free-100%25-22c55e?style=for-the-badge" alt="完全免费" />
     <a href="https://github.com/xjli360/sealeap-ecommerce-skills/stargazers"><img src="https://img.shields.io/github/stars/xjli360/sealeap-ecommerce-skills?style=for-the-badge&logo=github" alt="GitHub stars" /></a>
@@ -32,19 +32,19 @@
 
 ## 技能目录
 
-截至 **2026-10-16**，共有 **195 个 Skills**：15 个综合评审入口 + 180 个专项任务，八个平台均超过20个。全部使用独立的 `SKILL.md` 架构，并附带参考文件、调用元数据和 MIT 许可。
+截至 **2026-12-06**，共有 **198 个 Skills**：15 个综合评审入口 + 183 个专项任务，八个平台均超过20个。全部使用独立的 `SKILL.md` 架构，并附带参考文件、调用元数据和 MIT 许可。
 
 | 平台 | 数量 | 主要方向 | 目录 |
 | --- | ---: | --- | --- |
-| Shopify | 28 | 定位与单位经济、供应验证、Feed、SEO、转化、弃单、邮件、多仓、本地化、Meta、Shopping、增量、AI渠道验收 | [Shopify](sealeap-amazon-skills/shopify/) |
+| Shopify | 30 | 定位与单位经济、供应验证、Feed、SEO、转化、弃单、邮件、多仓、本地化、Meta、Shopping、增量、AI渠道验收 | [Shopify](sealeap-amazon-skills/shopify/) |
 | Etsy | 23 | 关键词与季节、原创/POD、数字品、工时定价、标签、摄影、定制、交期、客服、站内与站外广告 | [Etsy](sealeap-amazon-skills/etsy/) |
 | eBay | 23 | 已售比价、成色、类目、价格底线、属性、实拍、多渠道库存、绩效、VeRO、General/Priority、对账 | [eBay](sealeap-amazon-skills/ebay/) |
 | TikTok Shop | 22 | 趋势与演示、全成本、达人、佣金、寄样、素材权利、短视频、直播、爆量库存、履约、GMV Max | [TikTok Shop](sealeap-amazon-skills/tiktokshop/) |
-| Walmart | 24 | 搜索需求、商品组合、WFS、价格底线、目录身份、质量、查询份额、Buy Box、库存、绩效、广告位 | [Walmart](sealeap-amazon-skills/walmart/) |
+| Walmart | 25 | 搜索需求、商品组合、WFS、价格底线、目录身份、质量、查询份额、Buy Box、库存、绩效、广告位 | [Walmart](sealeap-amazon-skills/walmart/) |
 | Mercado Libre / 美客多 | 25 | 国家与模式、需求与季节、目录、Full、信誉、回款、Clips、目标ROAS与曝光损失 | [Mercado Libre](sealeap-amazon-skills/mercadolibre/) |
 | OZON | 26 | MPstats 数据验收、细分/价带/新品、俄语关键词、仓配、账单、CPC/PPO、预算与归因 | [OZON](sealeap-amazon-skills/ozon/) |
 | Wayfair | 24 | 供货价与扣款、家居规格/图片、组件多箱、CastleGate、售后、Sponsored Products/Shops、广告贡献 | [Wayfair](sealeap-amazon-skills/wayfair/) |
-| **合计** | **195** | **选品、运营与广告的具体任务** | [完整索引](sealeap-amazon-skills/README.md) |
+| **合计** | **198** | **选品、运营与广告的具体任务** | [完整索引](sealeap-amazon-skills/README.md) |
 
 此前新增25个美客多专项Skill，覆盖6个选品、13个运营和6个广告任务；附同币种贡献与现金情景的离线测算工具。见[美客多增量与来源边界](sealeap-amazon-skills/RESEARCH-MERCADOLIBRE-20260927.md)。此前补充见[五平台增量](sealeap-amazon-skills/RESEARCH-EXTRA-20260924.md)。
 
@@ -55,6 +55,8 @@ TikTok Shop的22个Skill现补充[单位经济与佣金上限计算器](sealeap-
 此前于2026-09-29新增 **24 个 Wayfair Skills**：选品6、运营12、广告6。围绕供货模式、家居商品信息、大件与多箱履约、CastleGate、扣款及广告经营编写，附 **供货贡献测算** 和 **多箱发货清单校验** 两个离线工具。见[Wayfair来源与验证边界](sealeap-amazon-skills/RESEARCH-WAYFAIR-20260929.md)。
 
 2026-10-16新增 **Shopify AI销售渠道验收**，并补强26个既有Skill：TikTok新版SPS与AI图片/售后、Google商品接口退役、Etsy广告/关键词/余额、WFS旺季及其他地区规则核验。新增20项官方核查记录，没有新增社区互动来源；仅索引可读或账户资格未确认的内容保留条件分支。详见[本轮更新与证据边界](sealeap-amazon-skills/RESEARCH-REFRESH-20261016.md)。
+
+2026-12-06 新增 Shopify 双支付对账、多门店发票与实收核对，以及 Walmart 最终结算 3 个包，并更新退货、广告归因、内容授权与费用核算。见[17 个选题清单](sealeap-amazon-skills/RESEARCH-REFRESH-20261206.md)。
 
 ### 从常见问题开始
 
@@ -101,7 +103,7 @@ cd sealeap-ecommerce-skills
 
 ## 来源与质量
 
-本版包含 **81 个证据单元：78 条可访问内容与 3 个开源仓库**，另有 **131 项官方规则核查记录（含同一页面的版本复核）**。来源覆盖小红书、知乎、B站、抖音、YouTube、GitHub及行业公开文章。
+本版包含 **100 个证据单元，含 97 条公开内容与 3 个开源仓库**，另有 **156 项官方规则核查记录（含同一页面的版本复核）**。来源覆盖小红书、知乎、B站、抖音、YouTube、GitHub及行业公开文章。
 
 此前已研究了 [eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills)（MIT），建立 **98 个上游文件到85个专项任务**的映射。仓库Stars/Forks是仓库级社区指标，不能拆成每个Skill的点赞，也不证明商业效果。部分上游文件只有主题简介，仅用作选题线索，执行流程由本项目重新编写。
 

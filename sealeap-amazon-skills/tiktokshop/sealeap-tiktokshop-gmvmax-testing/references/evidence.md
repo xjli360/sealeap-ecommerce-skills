@@ -29,3 +29,11 @@
 R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计入互动来源数量。单次查阅不保证长期有效。
 
 许可见本Skill附带的 [MIT文本](../LICENSE)。
+
+## 2026-12-06 增补
+
+官方资料核对日期为 2026-12-06。
+
+- R139 [TikTok GMV Max 日 ROI 保护](https://ads.tiktok.com/resources/help/article/about-roi-protection-for-gmv-max-campaigns?lang=en)。核读官方正文相关章节。日订单、小时目标、失格动作及预计广告金公式。
+
+- R140 [TikTok Growth autopilot 七日保护](https://ads.tiktok.com/resources/help/article/about-product-gmv-max-growth-autopilot-roi-protection-and-compensation-rules?lang=en)。核读官方正文相关章节。七日稳定条件、探索预算与补偿公式。

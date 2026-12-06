@@ -25,3 +25,17 @@
 ## M 与许可
 
 本包的输入、流程、判读分支、模板与合成案例为模型综合，并经上述规则校正；未导入本地业务Skill。原创整理采用[MIT许可](../LICENSE)，不转移第三方原始文章、音视频和商标权利。
+
+## 2026-12-06 增补
+
+按单条材料核验传播量。案例只支持适用情境；操作流程、工作表与练习为 SeaLeap 独立编写。
+
+| 编号 | 渠道与互动区间 | 核读范围 |
+| --- | --- | --- |
+| DE12 | Reddit，评论 50–99 | 核读当事人原帖或后续更新。 |
+
+官方资料核对日期为 2026-12-06。
+
+- R148 [美客多阿根廷 Mi Página](https://vendedores.mercadolibre.com.ar/nota/disena-tu-pagina-dentro-de-mercado-libre?suScope=prod)。可见官方索引摘录。官方索引；具体定价和启停需账户核验。
+
+- R149 [美客多阿根廷销售费用模拟器](https://developers.mercadolibre.com.ar/es_ar/comision-por-vender)。可见官方索引摘录。费用模拟受站点、物流、类目、数量等输入影响。

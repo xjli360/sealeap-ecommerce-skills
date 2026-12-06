@@ -17,6 +17,7 @@ ALLOWED_HOSTS = {
     "developers.google.com", "seller.tiktokglobalshop.com",
     "developers.mercadolibre.com.ar", "seller.ozon.kz",
 }
+ALLOWED_HOSTS.update({"changelog.shopify.com", "help.pinterest.com", "seller-us.tiktok.com", "seller.ozon.ru", "vendedores.mercadolibre.com.ar", "vendedores.mercadolibre.com.mx"})
 errors = []
 def require(ok, message):
     if not ok:
@@ -103,7 +104,7 @@ for rid, rule in refresh_rules.items():
 for source in source_rows:
     require(bool(source["used_by"]), "Unused accepted source: " + source["id"])
     require(bool(source["engagement_bands"]), "Missing engagement: " + source["id"])
-    require(source["metric_verification"] in {"live_public_api", "search_index", "authenticated_browser"}, "Unclear verification mode")
+    require(source["metric_verification"] in {"live_public_api", "search_index", "authenticated_browser", "public_page"}, "Unclear verification mode")
     require(bool(source["content_coverage"]) and bool(source["limitations"]), "Missing source boundary")
     require(not {"url", "author", "handle", "origin_group", "metrics"}.intersection(source), "Private source mapping in public register")
 
