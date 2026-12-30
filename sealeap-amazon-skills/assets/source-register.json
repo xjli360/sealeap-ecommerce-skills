@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "created_on": "2026-09-23",
-  "edition": "2026-12-06-operations-refresh",
+  "edition": "2026-12-30-operations-refresh",
   "sources": [
     {
       "id": "S01",
@@ -2145,7 +2145,1174 @@
       "used_by": [
         "sealeap-etsy-brand-content"
       ]
+    },
+    {
+      "id": "WE01",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "Shopify 商品 CSV 覆盖与变体图片预检",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-csv-variant-preflight"
+      ]
+    },
+    {
+      "id": "WE02",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "第三方仓接单后的地址和规格修改",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-fulfillment-returns"
+      ]
+    },
+    {
+      "id": "WE03",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "Shopify Markets 与 Google 商品报价差异复现",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-product-feed",
+        "sealeap-shopify-google-shopping"
+      ]
+    },
+    {
+      "id": "WE04",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "排查跳过购物车的结账与恢复邮件资格",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-checkout-recovery",
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "WE05",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "50–99"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "排查跳过购物车的结账与恢复邮件资格",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-checkout-recovery",
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "WE06",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "多供应商变体的历史成本与补货报价",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-unit-economics",
+        "sealeap-shopify-pos-invoice-receiving"
+      ]
+    },
+    {
+      "id": "WE07",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "多供应商变体的历史成本与补货报价",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-unit-economics",
+        "sealeap-shopify-pos-invoice-receiving"
+      ]
+    },
+    {
+      "id": "WE08",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "面单实扣和后续运费调整逐笔还原",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-fulfillment-returns",
+        "sealeap-shopify-unit-economics"
+      ]
+    },
+    {
+      "id": "WE09",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "从搜索文章和社媒入口追踪商品承接",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-conversion-audit",
+        "sealeap-shopify-content-plan",
+        "sealeap-shopify-technical-seo"
+      ]
+    },
+    {
+      "id": "WE10",
+      "platform": "shopify",
+      "channel": "抖音",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "saves": "100–499"
+      },
+      "content_coverage": "核读视频配文。",
+      "quality_scope": "从搜索文章和社媒入口追踪商品承接",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-conversion-audit",
+        "sealeap-shopify-content-plan",
+        "sealeap-shopify-technical-seo"
+      ]
+    },
+    {
+      "id": "WE11",
+      "platform": "shopify",
+      "channel": "Instagram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读短视频配文，不从画面猜测效果。",
+      "quality_scope": "移动端切换规格后的加购一致性",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-conversion-audit",
+        "sealeap-shopify-product-page-copy"
+      ]
+    },
+    {
+      "id": "WE12",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "移动端切换规格后的加购一致性",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-conversion-audit",
+        "sealeap-shopify-product-page-copy"
+      ]
+    },
+    {
+      "id": "WE13",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "Shopify Inbox 自动客服答复与人工接管验收",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-inbox-agent-review"
+      ]
+    },
+    {
+      "id": "WE14",
+      "platform": "shopify",
+      "channel": "Shopify 社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读问题和可见跟帖，剔除已删占位。",
+      "quality_scope": "分开核验 Shop 展示与直接购买",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-store-operations",
+        "sealeap-shopify-agentic-storefront-audit"
+      ]
+    },
+    {
+      "id": "WE15",
+      "platform": "shopify",
+      "channel": "X",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开单帖正文。",
+      "quality_scope": "欧洲取件点入口与套餐排查",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-fulfillment-returns",
+        "sealeap-shopify-international-localization"
+      ]
+    },
+    {
+      "id": "WE16",
+      "platform": "shopify",
+      "channel": "X",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000,000+"
+      },
+      "content_coverage": "核读公开单帖正文。",
+      "quality_scope": "Shopify 商家侧 AI 草稿、应用及线上变更验收",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-ai-change-review"
+      ]
+    },
+    {
+      "id": "WE17",
+      "platform": "shopify",
+      "channel": "TikTok",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读视频作者配文，不外推未见画面。",
+      "quality_scope": "Shopify 商家侧 AI 草稿、应用及线上变更验收",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-ai-change-review"
+      ]
+    },
+    {
+      "id": "WE18",
+      "platform": "etsy",
+      "channel": "Reddit",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "100–499"
+      },
+      "content_coverage": "核读原帖文字，采用单帖评论数。",
+      "quality_scope": "预计送达时间早于定制完工日的排查",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-etsy-shipping-promises",
+        "sealeap-etsy-capacity-planning"
+      ]
+    },
+    {
+      "id": "WE19",
+      "platform": "etsy",
+      "channel": "Reddit",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读原帖文字，采用单帖评论数。",
+      "quality_scope": "预计送达时间早于定制完工日的排查",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-etsy-shipping-promises",
+        "sealeap-etsy-capacity-planning"
+      ]
+    },
+    {
+      "id": "WE20",
+      "platform": "etsy",
+      "channel": "YouTube",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "10,000–99,999"
+      },
+      "content_coverage": "核读公开视频的相关字幕片段，自动字幕有误差。",
+      "quality_scope": "把 Pinterest 趋势转成可验证的 Etsy 商品假设",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-etsy-market-keywords",
+        "sealeap-etsy-brand-content"
+      ]
+    },
+    {
+      "id": "WE21",
+      "platform": "etsy",
+      "channel": "YouTube",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "10,000–99,999"
+      },
+      "content_coverage": "核读公开视频的相关字幕片段，自动字幕有误差。",
+      "quality_scope": "把 Pinterest 趋势转成可验证的 Etsy 商品假设",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-etsy-market-keywords",
+        "sealeap-etsy-brand-content"
+      ]
+    },
+    {
+      "id": "WE22",
+      "platform": "ebay",
+      "channel": "Reddit",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "100–499"
+      },
+      "content_coverage": "核读原帖文字，采用单帖评论数。",
+      "quality_scope": "eBay 退款结案后妥投与费用追回核对",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ebay-late-delivery-appeal"
+      ]
+    },
+    {
+      "id": "WE23",
+      "platform": "ebay",
+      "channel": "Reddit",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读原帖文字，采用单帖评论数。",
+      "quality_scope": "美国普通信封、标准信封与平台配送的选择",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ebay-shipping-policy"
+      ]
+    },
+    {
+      "id": "WE24",
+      "platform": "ebay",
+      "channel": "TikTok",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读视频作者配文，不外推未见画面。",
+      "quality_scope": "美国普通信封、标准信封与平台配送的选择",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ebay-shipping-policy"
+      ]
+    },
+    {
+      "id": "WE25",
+      "platform": "ebay",
+      "channel": "YouTube",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开视频的相关字幕片段，自动字幕有误差。",
+      "quality_scope": "美国普通信封、标准信封与平台配送的选择",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ebay-shipping-policy"
+      ]
+    },
+    {
+      "id": "WE26",
+      "platform": "ebay",
+      "channel": "YouTube",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "10,000–99,999"
+      },
+      "content_coverage": "核读公开视频的相关字幕片段，自动字幕有误差。",
+      "quality_scope": "缺少 SKU 的二手孤品重新定位",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ebay-inventory-multichannel"
+      ]
+    },
+    {
+      "id": "WE27",
+      "platform": "tiktokshop",
+      "channel": "Reddit",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读原帖文字，采用单帖评论数。",
+      "quality_scope": "从达人邀约损耗到单一达人依赖",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-creator-discovery",
+        "sealeap-tiktokshop-sample-operations"
+      ]
+    },
+    {
+      "id": "WE28",
+      "platform": "tiktokshop",
+      "channel": "Reddit",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读原帖文字，采用单帖评论数。",
+      "quality_scope": "从达人邀约损耗到单一达人依赖",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-creator-discovery",
+        "sealeap-tiktokshop-sample-operations"
+      ]
+    },
+    {
+      "id": "WE29",
+      "platform": "tiktokshop",
+      "channel": "YouTube",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开视频的相关字幕片段，自动字幕有误差。",
+      "quality_scope": "从达人邀约损耗到单一达人依赖",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-creator-discovery",
+        "sealeap-tiktokshop-sample-operations"
+      ]
+    },
+    {
+      "id": "WE30",
+      "platform": "tiktokshop",
+      "channel": "Reddit",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读原帖文字，采用单帖评论数。",
+      "quality_scope": "寄样批次的回本日与下一批现金上限",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-sample-operations",
+        "sealeap-tiktokshop-unit-economics"
+      ]
+    },
+    {
+      "id": "WE31",
+      "platform": "tiktokshop",
+      "channel": "小红书",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "saves": "100–499"
+      },
+      "content_coverage": "核读笔记文字，未以图片外推结论。",
+      "quality_scope": "寄样批次的回本日与下一批现金上限",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-sample-operations",
+        "sealeap-tiktokshop-unit-economics"
+      ]
+    },
+    {
+      "id": "WE32",
+      "platform": "tiktokshop",
+      "channel": "YouTube",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开视频的相关字幕片段，自动字幕有误差。",
+      "quality_scope": "美国站 AI 视频逐镜头披露与实物核验",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-creator-brief-rights",
+        "sealeap-tiktokshop-content-product-fit"
+      ]
+    },
+    {
+      "id": "WE33",
+      "platform": "tiktokshop",
+      "channel": "X",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "10,000–99,999"
+      },
+      "content_coverage": "核读公开单帖正文。",
+      "quality_scope": "美国站 AI 视频逐镜头披露与实物核验",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-creator-brief-rights",
+        "sealeap-tiktokshop-content-product-fit"
+      ]
+    },
+    {
+      "id": "WE34",
+      "platform": "tiktokshop",
+      "channel": "跨境行业专栏",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开行业文章。",
+      "quality_scope": "单品深讲与多品轮播的交替试验",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-live-assortment"
+      ]
+    },
+    {
+      "id": "WE35",
+      "platform": "walmart",
+      "channel": "Reddit",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读原帖文字，采用单帖评论数。",
+      "quality_scope": "Walmart 美国新卖家的滚动回款延迟",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-walmart-store-operations",
+        "sealeap-walmart-final-settlement-audit"
+      ]
+    },
+    {
+      "id": "WE36",
+      "platform": "walmart",
+      "channel": "跨境卖家社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开主题正文。",
+      "quality_scope": "Walmart 批量上架的失败重试与版本冲突",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-walmart-catalog-identity"
+      ]
+    },
+    {
+      "id": "WE37",
+      "platform": "mercadolibre",
+      "channel": "YouTube",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "10,000–99,999"
+      },
+      "content_coverage": "核读公开视频的相关字幕片段，自动字幕有误差。",
+      "quality_scope": "巴西销售期、收费账期和资金释放三表核对",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-mercadolibre-payment-fee-reconciliation"
+      ]
+    },
+    {
+      "id": "WE38",
+      "platform": "mercadolibre",
+      "channel": "TikTok",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读视频作者配文，不外推未见画面。",
+      "quality_scope": "墨西哥直销、转售与代扣凭证核对",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-mercadolibre-payment-fee-reconciliation",
+        "sealeap-mercadolibre-unit-economics"
+      ]
+    },
+    {
+      "id": "WE39",
+      "platform": "mercadolibre",
+      "channel": "抖音",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "likes": "100–499"
+      },
+      "content_coverage": "核读配文与相关语音转写，未逐帧核验。",
+      "quality_scope": "墨西哥直销、转售与代扣凭证核对",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-mercadolibre-payment-fee-reconciliation",
+        "sealeap-mercadolibre-unit-economics"
+      ]
+    },
+    {
+      "id": "WE40",
+      "platform": "mercadolibre",
+      "channel": "小红书",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "50–99"
+      },
+      "content_coverage": "核读笔记文字，未以图片外推结论。",
+      "quality_scope": "同批刊登的知识产权、限制与标签风险",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-mercadolibre-ip-policy-response",
+        "sealeap-mercadolibre-fulfillment-dispatch-controls"
+      ]
+    },
+    {
+      "id": "WE41",
+      "platform": "wayfair",
+      "channel": "跨境卖家社区",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开主题正文。",
+      "quality_scope": "Wayfair 竞品划线价与供应商报价分离",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-wayfair-competitor-price-style",
+        "sealeap-wayfair-wholesale-economics"
+      ]
+    },
+    {
+      "id": "WE42",
+      "platform": "ozon",
+      "channel": "Telegram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读俄文频道公开消息，量级取页面显示。",
+      "quality_scope": "Ozon 丢损赔偿的取价日期及样本",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-settlement-audit",
+        "sealeap-ozon-returns-quality"
+      ]
+    },
+    {
+      "id": "WE43",
+      "platform": "ozon",
+      "channel": "Telegram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读俄文频道公开消息，量级取页面显示。",
+      "quality_scope": "Ozon 丢损赔偿的取价日期及样本",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-settlement-audit",
+        "sealeap-ozon-returns-quality"
+      ]
+    },
+    {
+      "id": "WE44",
+      "platform": "ozon",
+      "channel": "Telegram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读俄文频道公开消息，量级取页面显示。",
+      "quality_scope": "Ozon FBO 实物与 FBS 整卡条码预检",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-barcode-preflight"
+      ]
+    },
+    {
+      "id": "WE45",
+      "platform": "ozon",
+      "channel": "Telegram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读俄文频道公开消息，量级取页面显示。",
+      "quality_scope": "Ozon FBO 实物与 FBS 整卡条码预检",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-barcode-preflight"
+      ]
+    },
+    {
+      "id": "WE46",
+      "platform": "ozon",
+      "channel": "Telegram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读俄文频道公开消息，量级取页面显示。",
+      "quality_scope": "Ozon FBO 实物与 FBS 整卡条码预检",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-barcode-preflight"
+      ]
+    },
+    {
+      "id": "WE47",
+      "platform": "ozon",
+      "channel": "Telegram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读俄文频道公开消息，量级取页面显示。",
+      "quality_scope": "FBO 每包装单元的收货条件和 QR 方案",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-fulfillment-choice",
+        "sealeap-ozon-warehouse-allocation"
+      ]
+    },
+    {
+      "id": "WE48",
+      "platform": "ozon",
+      "channel": "Telegram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读俄文频道公开消息，量级取页面显示。",
+      "quality_scope": "FBS 周末预订取消后的实物归属",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-fulfillment-choice",
+        "sealeap-ozon-replenishment"
+      ]
+    },
+    {
+      "id": "WE49",
+      "platform": "ozon",
+      "channel": "Telegram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读俄文频道公开消息，量级取页面显示。",
+      "quality_scope": "仓群合并后的历史分区与新旧锁价",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-warehouse-allocation"
+      ]
+    },
+    {
+      "id": "WE50",
+      "platform": "ozon",
+      "channel": "Telegram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "10,000–99,999"
+      },
+      "content_coverage": "核读俄文频道公开消息，量级取页面显示。",
+      "quality_scope": "仓群合并后的历史分区与新旧锁价",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-warehouse-allocation"
+      ]
+    },
+    {
+      "id": "WE51",
+      "platform": "ozon",
+      "channel": "Telegram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读俄文频道公开消息，量级取页面显示。",
+      "quality_scope": "对手热门搜索词与商品承接验证",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-keyword-map",
+        "sealeap-ozon-competitor-map"
+      ]
+    },
+    {
+      "id": "WE52",
+      "platform": "ozon",
+      "channel": "Telegram",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读俄文频道公开消息，量级取页面显示。",
+      "quality_scope": "对手热门搜索词与商品承接验证",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-keyword-map",
+        "sealeap-ozon-competitor-map"
+      ]
+    },
+    {
+      "id": "WE53",
+      "platform": "ozon",
+      "channel": "YouTube",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开视频的相关字幕片段，自动字幕有误差。",
+      "quality_scope": "点击付费七天预测与实际结果对照",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ozon-budget-pacing",
+        "sealeap-ozon-pay-per-click-test"
+      ]
+    },
+    {
+      "id": "WE54",
+      "platform": "tiktokshop",
+      "channel": "跨境行业专栏",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开行业文章。",
+      "quality_scope": "英国站套装内禁限售组件排查",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-listing-localization",
+        "sealeap-tiktokshop-store-operations"
+      ]
+    },
+    {
+      "id": "WE55",
+      "platform": "tiktokshop",
+      "channel": "跨境行业专栏",
+      "observed_on": "2026-12-29",
+      "metric_verification": "public_page",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开行业文章。",
+      "quality_scope": "越南站客服和自动回复逐句复核",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-fulfillment-service",
+        "sealeap-tiktokshop-returns-feedback"
+      ]
+    },
+    {
+      "id": "WE56",
+      "platform": "shopify",
+      "channel": "GitHub",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "stars": "100–499"
+      },
+      "content_coverage": "核读公开项目的业务方法章节。关注量只代表仓库。",
+      "quality_scope": "Shopify 批发询盘与报价权限核对",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "repository",
+      "used_by": [
+        "sealeap-shopify-b2b-inquiry-qualification"
+      ]
+    },
+    {
+      "id": "WE57",
+      "platform": "shopify",
+      "channel": "LinkedIn",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读单帖文字，采用可验证的评论数。",
+      "quality_scope": "Shopify 商品会话与超过 100% 的加购率",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "WE58",
+      "platform": "shopify",
+      "channel": "LinkedIn",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读单帖文字，采用可验证的评论数。",
+      "quality_scope": "Shopify 商品会话与超过 100% 的加购率",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "WE59",
+      "platform": "shopify",
+      "channel": "LinkedIn",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "50–99"
+      },
+      "content_coverage": "核读单帖文字，采用可验证的评论数。",
+      "quality_scope": "还原 Shopify 会话筛选与转化率分母",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-checkout-recovery",
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "WE60",
+      "platform": "shopify",
+      "channel": "LinkedIn",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读单帖文字，采用可验证的评论数。",
+      "quality_scope": "Meta 商品发现与 Muse 直接结账验收",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-agentic-storefront-audit"
+      ]
+    },
+    {
+      "id": "WE61",
+      "platform": "tiktokshop",
+      "channel": "微信公众号",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "10,000–99,999"
+      },
+      "content_coverage": "按原文匹配单篇指标并核读文章文字。",
+      "quality_scope": "TikTok 品牌搜索与品类曝光分流",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-tiktokshop-analytics-attribution",
+        "sealeap-tiktokshop-trend-validation"
+      ]
+    },
+    {
+      "id": "WE62",
+      "platform": "walmart",
+      "channel": "LinkedIn",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读单帖文字，采用可验证的评论数。",
+      "quality_scope": "Walmart 达人试点的线上与门店归因对账",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-walmart-ads-reconciliation"
+      ]
+    },
+    {
+      "id": "WE63",
+      "platform": "ebay",
+      "channel": "LinkedIn",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "comments": "20–49"
+      },
+      "content_coverage": "核读单帖文字，采用可验证的评论数。",
+      "quality_scope": "eBay 付费点击率突增的分母检查",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ebay-priority-ads",
+        "sealeap-ebay-ad-attribution"
+      ]
+    },
+    {
+      "id": "WE64",
+      "platform": "shopify",
+      "channel": "抖音",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "saves": "100–499"
+      },
+      "content_coverage": "核读配文与相关语音转写，未逐帧核验。",
+      "quality_scope": "目的国能看到商品却不能下单的检查",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-shopify-fulfillment-returns",
+        "sealeap-shopify-international-localization"
+      ]
+    },
+    {
+      "id": "WE65",
+      "platform": "etsy",
+      "channel": "Threads",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "1,000–9,999"
+      },
+      "content_coverage": "核读公开单帖正文。",
+      "quality_scope": "定制报价与结账优惠冲突预检",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-etsy-custom-orders",
+        "sealeap-etsy-pricing-capacity"
+      ]
+    },
+    {
+      "id": "WE66",
+      "platform": "ebay",
+      "channel": "Threads",
+      "observed_on": "2026-12-29",
+      "metric_verification": "live_public_api",
+      "engagement_bands": {
+        "views": "100,000–999,999"
+      },
+      "content_coverage": "核读公开单帖正文。",
+      "quality_scope": "二手商品不退货声明与描述不符分流",
+      "limitations": "仅作选题与待验证方法。互动不证明经营效果，同源转述不作独立验证。",
+      "metric_scope": "individual_content",
+      "used_by": [
+        "sealeap-ebay-returns-diagnosis",
+        "sealeap-ebay-condition-value"
+      ]
     }
   ],
-  "updated_on": "2026-12-06"
+  "updated_on": "2026-12-30"
 }

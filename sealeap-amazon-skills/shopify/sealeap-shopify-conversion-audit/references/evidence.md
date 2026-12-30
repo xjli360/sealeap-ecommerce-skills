@@ -41,3 +41,26 @@ R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计
 官方资料核对日期为 2026-12-06。
 
 - R141 [Shopify 运费设置](https://help.shopify.com/en/manual/fulfillment/setup/shipping-rates/setting-up-shipping-rates)。核读官方正文相关章节。帮助中心正文。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE04 | Shopify 社区，评论或回复 20–49 | 核读问题和可见跟帖，剔除已删占位。 | 排查跳过购物车的结账与恢复邮件资格 |
+| WE05 | Shopify 社区，评论或回复 50–99 | 核读问题和可见跟帖，剔除已删占位。 | 排查跳过购物车的结账与恢复邮件资格 |
+| WE09 | Shopify 社区，评论或回复 20–49 | 核读问题和可见跟帖，剔除已删占位。 | 从搜索文章和社媒入口追踪商品承接 |
+| WE10 | 抖音，收藏 100–499 | 核读视频配文。 | 从搜索文章和社媒入口追踪商品承接 |
+| WE11 | Instagram，浏览或播放 1,000–9,999 | 核读短视频配文，不从画面猜测效果。 | 移动端切换规格后的加购一致性 |
+| WE12 | Shopify 社区，评论或回复 20–49 | 核读问题和可见跟帖，剔除已删占位。 | 移动端切换规格后的加购一致性 |
+| WE57 | LinkedIn，评论或回复 20–49 | 核读单帖文字，采用可验证的评论数。 | Shopify 商品会话与超过 100% 的加购率 |
+| WE58 | LinkedIn，评论或回复 20–49 | 核读单帖文字，采用可验证的评论数。 | Shopify 商品会话与超过 100% 的加购率 |
+| WE59 | LinkedIn，评论或回复 50–99 | 核读单帖文字，采用可验证的评论数。 | 还原 Shopify 会话筛选与转化率分母 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R163 [Shopify · 弃单恢复](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts)。2026-12-29 核读官方正文。部分疑似机器人尝试不会列入弃单，仍会有漏网，核对未发送原因。
+- R204 [Shopify · 12 月 22 日新商品会话报表](https://changelog.shopify.com/posts/see-how-shoppers-interact-with-each-product-in-shopify-analytics)。2026-12-29 核读官方正文。四种报表和产品维度。允许跳过商品页加购，按产品逐步去重，不宜全店直接相加。
+- R205 [Shopify · 12 月 8 日会话统计更新](https://changelog.shopify.com/posts/analytics-can-now-count-sessions-that-browser-tracking-misses)。2026-12-29 核读官方正文。Detected 与 Not detected 可区分。默认报表、营销报表和新建报表使用的筛选条件可能不同。
+- R206 [Shopify · 机器人筛选](https://help.shopify.com/en/manual/intro-to-shopify/bots/bot-filtering)。2026-12-29 核读官方正文。机器人分类与浏览器是否运行追踪是两个不同维度。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

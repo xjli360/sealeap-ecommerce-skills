@@ -38,3 +38,17 @@
 官方资料核对日期为 2026-12-06。
 
 - R151 [OZON 12 月起服务费用计算](https://seller.ozon.ru/media/news/s-1-dekabrja-schitaem-uslugi-po-novomu/)。核读官方正文相关章节。官方正文；按新订单进入时间分界。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE42 | Telegram，浏览或播放 1,000–9,999 | 核读俄文频道公开消息，量级取页面显示。 | Ozon 丢损赔偿的取价日期及样本 |
+| WE43 | Telegram，浏览或播放 1,000–9,999 | 核读俄文频道公开消息，量级取页面显示。 | Ozon 丢损赔偿的取价日期及样本 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R190 [Ozon · 早期合同说明](https://seller.ozon.ru/media/news/utochnenija-v-dogovore-vozmeshhenija-shtrikhkody-i-prijomka-po-fbo/)。2026-12-29 核读官方正文。FBO 和 FBS 的唯一条码检查不同。丢损取价的原日期已由后续公告变更。
+- R191 [Ozon · 丢损取价日期更正](https://seller.ozon.ru/media/news/avtomatizatsija-rassylok-i-drugie-obnovlenija-v-dogovore/)。2026-12-30 核读官方正文。明确从 12 月 28 日推迟至 1 月 1 日，并说明交入物流后被取消或未领取订单的处理。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

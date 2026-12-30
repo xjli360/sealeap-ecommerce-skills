@@ -33,3 +33,18 @@ R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计
 - R121：[Etsy Marketplace Insights](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool)。读取范围：官方正文相关章节。
 
 本轮补充 R 与 M，不增加个人来源或互动证据；详细适用范围和验收分支见 [Marketplace Insights取数与判读](policy-20261016.md)。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE20 | YouTube，浏览或播放 10,000–99,999 | 核读公开视频的相关字幕片段，自动字幕有误差。 | 把 Pinterest 趋势转成可验证的 Etsy 商品假设 |
+| WE21 | YouTube，浏览或播放 10,000–99,999 | 核读公开视频的相关字幕片段，自动字幕有误差。 | 把 Pinterest 趋势转成可验证的 Etsy 商品假设 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R173 [Pinterest Predicts 2027](https://newsroom.pinterest.com/news/pinterest-predicts-2027/)。2026-12-29 核读官方正文。2027 年趋势信号，只能用于生成商品假设。
+- R174 [Pinterest · 趋势方法](https://business.pinterest.com/en-us/pinterest-predicts/about/)。2026-12-29 核读官方正文。搜索、视觉和互动信号不直接代表另一个市场的成交。
+- R175 [Etsy · Marketplace Insights](https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool)。2026-12-29 核读官方正文。可查最近 30 天的搜索与刊登等数据。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

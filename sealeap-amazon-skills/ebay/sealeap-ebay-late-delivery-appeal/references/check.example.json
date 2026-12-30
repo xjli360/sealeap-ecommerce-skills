@@ -1,0 +1,17 @@
+{
+  "case": "INR-test",
+  "as_of": "2026-12-30",
+  "resolution": "platform",
+  "closed": "2026-12-20",
+  "new_evidence": true,
+  "case_eligible": true,
+  "currency": "USD",
+  "credits": [
+    {
+      "ref": "fee-1",
+      "currency": "USD",
+      "amount": 5,
+      "stage": "pending"
+    }
+  ]
+}

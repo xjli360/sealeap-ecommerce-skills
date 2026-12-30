@@ -26,3 +26,16 @@
 R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计入互动来源数量。单次查阅不保证长期有效。
 
 许可见本Skill附带的 [MIT文本](../LICENSE)。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE63 | LinkedIn，评论或回复 20–49 | 核读单帖文字，采用可验证的评论数。 | eBay 付费点击率突增的分母检查 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R210 [eBay UK · Priority](https://www.ebay.co.uk/help/selling/ebay-advertising/promoted-listings/priority-campaign-strategy?id=5299)。2026-12-29 核读官方正文。按点击计费的推广策略须单列预算和费用。
+- R211 [eBay UK · 推广策略](https://www.ebay.co.uk/help/selling/listings/promoted-listings?id=5295)。2026-12-29 核读官方正文。General 的成交收费与 Priority 的点击收费不能混用。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

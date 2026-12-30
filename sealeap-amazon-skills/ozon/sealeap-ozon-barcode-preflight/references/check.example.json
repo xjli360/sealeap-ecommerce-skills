@@ -1,0 +1,40 @@
+{
+  "handover": "2027-02-02",
+  "contract_checked": true,
+  "mpstats_ref": "demo-ledger",
+  "platform_duplicates": [
+    "008"
+  ],
+  "platform_checked": [
+    "008",
+    "012"
+  ],
+  "products": [
+    {
+      "item": "item-A",
+      "mode": "FBO",
+      "card": [
+        "012",
+        "008"
+      ],
+      "scanned": [
+        "012"
+      ],
+      "marked_exception": false,
+      "scope_complete": true
+    },
+    {
+      "item": "item-A",
+      "mode": "FBS",
+      "card": [
+        "012",
+        "008"
+      ],
+      "scanned": [
+        "012"
+      ],
+      "marked_exception": false,
+      "scope_complete": true
+    }
+  ]
+}

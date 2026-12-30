@@ -1,0 +1,4 @@
+interface:
+  display_name: "eBay 退款后妥投与费用复核"
+  short_description: "核对退款结案后的妥投证据、申诉窗口及推广费实际返还情况"
+  default_prompt: "使用 $sealeap-ebay-late-delivery-appeal 核对结案后才出现的签收证据能否用于复核，并分开列出待返费用。"

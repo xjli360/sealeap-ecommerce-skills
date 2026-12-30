@@ -17,6 +17,7 @@ ALLOWED_HOSTS = {
     "developers.google.com", "seller.tiktokglobalshop.com",
     "developers.mercadolibre.com.ar", "seller.ozon.kz",
 }
+ALLOWED_HOSTS.update({"business.pinterest.com", "developer.walmart.com", "newsroom.pinterest.com", "seller-uk.tiktok.com", "seller-vn.tiktok.com", "vendedores.mercadolivre.com.br", "www.ebay.co.uk", "www.shopify.com"})
 ALLOWED_HOSTS.update({"changelog.shopify.com", "help.pinterest.com", "seller-us.tiktok.com", "seller.ozon.ru", "vendedores.mercadolibre.com.ar", "vendedores.mercadolibre.com.mx"})
 errors = []
 def require(ok, message):
@@ -70,7 +71,9 @@ for row in entries:
     require("$" + row["name"] in yaml, "Default prompt missing skill invocation: " + row["name"])
     short = re.search(r'short_description: "([^"]+)"', yaml)
     require(bool(short) and 25 <= len(short.group(1)) <= 64, "UI description length: " + row["name"])
-    if not row["sources"]:
+    # A community example never downgrades a workflow grounded in full official documentation.
+    if (not row["sources"] or row.get("source_role") == "supplemental_scenarios"
+            or row.get("evidence_basis") == "official_rules_and_model"):
         require(row.get("evidence_basis") == "official_rules_and_model", "No mapped source or explicit official basis: " + row["name"])
         require(bool(row.get("rule_checks")), "No official rules for rule-only skill: " + row["name"])
         for rid in row.get("rule_checks", []):
@@ -102,6 +105,9 @@ for rid, rule in refresh_rules.items():
         require(name in entries_by_name and rid in entries_by_name[name].get("rule_checks", []), "Unmatched refreshed rule user: " + rid + " / " + name)
 
 for source in source_rows:
+    for name in source["used_by"]:
+        require(name in entries_by_name and source["id"] in entries_by_name[name]["sources"],
+                "Unmatched community evidence user: " + source["id"] + " / " + name)
     require(bool(source["used_by"]), "Unused accepted source: " + source["id"])
     require(bool(source["engagement_bands"]), "Missing engagement: " + source["id"])
     require(source["metric_verification"] in {"live_public_api", "search_index", "authenticated_browser", "public_page"}, "Unclear verification mode")

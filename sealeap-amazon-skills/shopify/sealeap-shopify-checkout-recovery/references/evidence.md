@@ -27,3 +27,19 @@
 R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计入互动来源数量。单次查阅不保证长期有效。
 
 许可见本Skill附带的 [MIT文本](../LICENSE)。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE04 | Shopify 社区，评论或回复 20–49 | 核读问题和可见跟帖，剔除已删占位。 | 排查跳过购物车的结账与恢复邮件资格 |
+| WE05 | Shopify 社区，评论或回复 50–99 | 核读问题和可见跟帖，剔除已删占位。 | 排查跳过购物车的结账与恢复邮件资格 |
+| WE59 | LinkedIn，评论或回复 50–99 | 核读单帖文字，采用可验证的评论数。 | 还原 Shopify 会话筛选与转化率分母 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R163 [Shopify · 弃单恢复](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts)。2026-12-29 核读官方正文。部分疑似机器人尝试不会列入弃单，仍会有漏网，核对未发送原因。
+- R205 [Shopify · 12 月 8 日会话统计更新](https://changelog.shopify.com/posts/analytics-can-now-count-sessions-that-browser-tracking-misses)。2026-12-29 核读官方正文。Detected 与 Not detected 可区分。默认报表、营销报表和新建报表使用的筛选条件可能不同。
+- R206 [Shopify · 机器人筛选](https://help.shopify.com/en/manual/intro-to-shopify/bots/bot-filtering)。2026-12-29 核读官方正文。机器人分类与浏览器是否运行追踪是两个不同维度。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

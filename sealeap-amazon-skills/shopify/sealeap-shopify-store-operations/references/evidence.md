@@ -45,3 +45,15 @@
 - R118：[Shopify Catalog与AI渠道商品发现](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/products)。读取范围：官方正文相关章节。
 
 本轮补充 R 与 M，不增加个人来源或互动证据；详细适用范围和验收分支见 [AI销售渠道运营验收](policy-20261016.md)。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE14 | Shopify 社区，评论或回复 20–49 | 核读问题和可见跟帖，剔除已删占位。 | 分开核验 Shop 展示与直接购买 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R167 [Shopify · Shop 渠道资格](https://help.shopify.com/en/manual/online-sales-channels/shop/eligibility/requirements)。2026-12-29 核读官方正文。仅展示并跳转网店和可以直接成交分两套条件。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify Inbox 自动答复与人工接管验收"
+  short_description: "抽检自动客服的事实、隐私及越权风险，确认转人工是否真的送达"
+  default_prompt: "使用 $sealeap-shopify-inbox-agent-review 核对这组匿名样例里哪些请求转到了人工、哪些只是显示邮箱。"

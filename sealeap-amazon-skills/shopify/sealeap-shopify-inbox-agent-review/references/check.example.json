@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "case": "online",
+      "facts_verified": true,
+      "privacy_ok": true,
+      "within_authority": true,
+      "human_requested": true,
+      "handoff_available": true,
+      "queued": true,
+      "context_preserved": true,
+      "staff_accepted": false
+    },
+    {
+      "case": "offline",
+      "facts_verified": true,
+      "privacy_ok": true,
+      "within_authority": true,
+      "human_requested": true,
+      "handoff_available": false,
+      "contact_shown": true,
+      "contact_verified": true,
+      "claimed_email_sent": true
+    }
+  ]
+}

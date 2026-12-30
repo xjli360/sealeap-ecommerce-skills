@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "collection": "sealeap-amazon-skills",
-  "edition": "2026-12-06-operations-refresh",
+  "edition": "2026-12-30-operations-refresh",
   "platforms": [
     "shopify",
     "etsy",
@@ -53,14 +53,16 @@
         "X01",
         "Z05",
         "Z06",
-        "X06"
+        "X06",
+        "WE14"
       ],
       "rule_checks": [
         "R01",
         "R15",
         "R18",
         "R117",
-        "R118"
+        "R118",
+        "R167"
       ],
       "merged_topics": [
         "商品页优化",
@@ -75,7 +77,11 @@
       ],
       "topic_reference": "references/feed-and-retention.md",
       "scope": "integrated",
-      "updated_on": "2026-10-16"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E27"
+      ]
     },
     {
       "name": "sealeap-shopify-advertising",
@@ -313,13 +319,15 @@
       "sources": [
         "T04",
         "T02",
-        "X03"
+        "X03",
+        "WE54"
       ],
       "rule_checks": [
         "R10",
         "R08",
         "R112",
-        "R127"
+        "R127",
+        "R197"
       ],
       "merged_topics": [
         "短视频内容",
@@ -333,7 +341,11 @@
       ],
       "topic_reference": "references/content-commerce.md",
       "scope": "integrated",
-      "updated_on": "2026-10-16"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E52"
+      ]
     },
     {
       "name": "sealeap-tiktokshop-advertising",
@@ -399,13 +411,15 @@
         "W04",
         "X04",
         "BL01",
-        "BL02"
+        "BL02",
+        "WE35"
       ],
       "rule_checks": [
         "R14",
         "R13",
         "R16",
-        "R17"
+        "R17",
+        "R184"
       ],
       "merged_topics": [
         "目录身份",
@@ -418,7 +432,12 @@
         "Offer准备与商品映射"
       ],
       "topic_reference": "references/search-diagnostics.md",
-      "scope": "integrated"
+      "scope": "integrated",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E39"
+      ]
     },
     {
       "name": "sealeap-walmart-advertising",
@@ -478,17 +497,28 @@
       "title": "Shopify 单位经济与获客上限",
       "path": "shopify/sealeap-shopify-unit-economics",
       "sources": [
-        "N01"
+        "N01",
+        "WE06",
+        "WE07",
+        "WE08"
       ],
       "rule_checks": [
-        "R24"
+        "R24",
+        "R164",
+        "R165"
       ],
       "merged_topics": [
         "订单贡献桥接表",
         "CAC与回收期情景",
         "费用缺口"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E22",
+        "E23"
+      ]
     },
     {
       "name": "sealeap-shopify-supplier-validation",
@@ -516,7 +546,9 @@
       "path": "shopify/sealeap-shopify-product-page-copy",
       "sources": [
         "N01",
-        "X06"
+        "X06",
+        "WE11",
+        "WE12"
       ],
       "rule_checks": [],
       "merged_topics": [
@@ -524,7 +556,12 @@
         "事实证据表",
         "FAQ与图片需求"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E25"
+      ]
     },
     {
       "name": "sealeap-shopify-product-feed",
@@ -534,11 +571,14 @@
       "path": "shopify/sealeap-shopify-product-feed",
       "sources": [
         "N01",
-        "X01"
+        "X01",
+        "WE03"
       ],
       "rule_checks": [
         "R15",
-        "R116"
+        "R116",
+        "R161",
+        "R162"
       ],
       "merged_topics": [
         "字段映射表",
@@ -546,7 +586,11 @@
         "修正与回读记录"
       ],
       "scope": "specialist",
-      "updated_on": "2026-10-16"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E20"
+      ]
     },
     {
       "name": "sealeap-shopify-technical-seo",
@@ -557,7 +601,9 @@
       "sources": [
         "N01",
         "S04",
-        "X06"
+        "X06",
+        "WE09",
+        "WE10"
       ],
       "rule_checks": [
         "R118"
@@ -568,7 +614,11 @@
         "修复优先级与验收"
       ],
       "scope": "specialist",
-      "updated_on": "2026-10-16"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E24"
+      ]
     },
     {
       "name": "sealeap-shopify-content-plan",
@@ -578,7 +628,9 @@
       "path": "shopify/sealeap-shopify-content-plan",
       "sources": [
         "N01",
-        "X06"
+        "X06",
+        "WE09",
+        "WE10"
       ],
       "rule_checks": [],
       "merged_topics": [
@@ -586,7 +638,12 @@
         "内容brief",
         "排期与复盘口径"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E24"
+      ]
     },
     {
       "name": "sealeap-shopify-conversion-audit",
@@ -598,11 +655,24 @@
         "N01",
         "S05",
         "DE04",
-        "DE05"
+        "DE05",
+        "WE04",
+        "WE05",
+        "WE09",
+        "WE10",
+        "WE11",
+        "WE12",
+        "WE57",
+        "WE58",
+        "WE59"
       ],
       "rule_checks": [
         "R01",
-        "R141"
+        "R141",
+        "R163",
+        "R204",
+        "R205",
+        "R206"
       ],
       "merged_topics": [
         "漏斗口径表",
@@ -610,8 +680,15 @@
         "单变量实验单"
       ],
       "scope": "specialist",
-      "edition_updated": "2026-12-06-operations-refresh",
-      "updated_on": "2026-12-06"
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E21",
+        "E24",
+        "E25",
+        "E56",
+        "E57"
+      ]
     },
     {
       "name": "sealeap-shopify-checkout-recovery",
@@ -620,17 +697,29 @@
       "title": "Shopify 结账排错与弃单恢复",
       "path": "shopify/sealeap-shopify-checkout-recovery",
       "sources": [
-        "N01"
+        "N01",
+        "WE04",
+        "WE05",
+        "WE59"
       ],
       "rule_checks": [
-        "R22"
+        "R22",
+        "R163",
+        "R205",
+        "R206"
       ],
       "merged_topics": [
         "结账问题分层",
         "恢复流程草稿",
         "去重与贡献口径"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E21",
+        "E57"
+      ]
     },
     {
       "name": "sealeap-shopify-email-lifecycle",
@@ -699,15 +788,33 @@
       "path": "shopify/sealeap-shopify-fulfillment-returns",
       "sources": [
         "N01",
-        "Z05"
+        "Z05",
+        "WE02",
+        "WE08",
+        "WE15",
+        "WE64"
       ],
-      "rule_checks": [],
+      "rule_checks": [
+        "R159",
+        "R160",
+        "R165",
+        "R168",
+        "R212"
+      ],
       "merged_topics": [
         "履约异常矩阵",
         "退货贡献桥接",
         "修复计划"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E19",
+        "E23",
+        "E28",
+        "E62"
+      ]
     },
     {
       "name": "sealeap-shopify-international-localization",
@@ -716,17 +823,27 @@
       "title": "Shopify 多市场本地化验收",
       "path": "shopify/sealeap-shopify-international-localization",
       "sources": [
-        "N01"
+        "N01",
+        "WE15",
+        "WE64"
       ],
       "rule_checks": [
-        "R23"
+        "R23",
+        "R168",
+        "R212"
       ],
       "merged_topics": [
         "市场差异表",
         "本地化文案",
         "购买路径验收"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E28",
+        "E62"
+      ]
     },
     {
       "name": "sealeap-shopify-meta-creative-testing",
@@ -756,12 +873,15 @@
       "path": "shopify/sealeap-shopify-google-shopping",
       "sources": [
         "N01",
-        "X01"
+        "X01",
+        "WE03"
       ],
       "rule_checks": [
         "R15",
         "R01",
-        "R116"
+        "R116",
+        "R161",
+        "R162"
       ],
       "merged_topics": [
         "商品分组表",
@@ -769,7 +889,11 @@
         "有限投放方案"
       ],
       "scope": "specialist",
-      "updated_on": "2026-10-16"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E20"
+      ]
     },
     {
       "name": "sealeap-shopify-incrementality-testing",
@@ -798,11 +922,16 @@
       "path": "etsy/sealeap-etsy-market-keywords",
       "sources": [
         "N01",
-        "Z01"
+        "Z01",
+        "WE20",
+        "WE21"
       ],
       "rule_checks": [
         "R02",
-        "R121"
+        "R121",
+        "R173",
+        "R174",
+        "R175"
       ],
       "merged_topics": [
         "意图词库",
@@ -810,7 +939,11 @@
         "需求缺口"
       ],
       "scope": "specialist",
-      "updated_on": "2026-10-16"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E31"
+      ]
     },
     {
       "name": "sealeap-etsy-competitor-gap",
@@ -858,17 +991,24 @@
       "title": "Etsy 工时定价与净贡献",
       "path": "etsy/sealeap-etsy-pricing-capacity",
       "sources": [
-        "N01"
+        "N01",
+        "WE65"
       ],
       "rule_checks": [
-        "R03"
+        "R03",
+        "R213"
       ],
       "merged_topics": [
         "成本与工时报价表",
         "利润情景",
         "产能约束"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E63"
+      ]
     },
     {
       "name": "sealeap-etsy-originality-pod",
@@ -998,11 +1138,13 @@
       "sources": [
         "N01",
         "Z01",
-        "DE07"
+        "DE07",
+        "WE65"
       ],
       "rule_checks": [
         "R02",
-        "R143"
+        "R143",
+        "R213"
       ],
       "merged_topics": [
         "定制输入模板",
@@ -1010,8 +1152,11 @@
         "沟通草稿"
       ],
       "scope": "specialist",
-      "edition_updated": "2026-12-06-operations-refresh",
-      "updated_on": "2026-12-06"
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E63"
+      ]
     },
     {
       "name": "sealeap-etsy-shipping-promises",
@@ -1020,17 +1165,25 @@
       "title": "Etsy 运费、制作与交期承诺",
       "path": "etsy/sealeap-etsy-shipping-promises",
       "sources": [
-        "N01"
+        "N01",
+        "WE18",
+        "WE19"
       ],
       "rule_checks": [
-        "R02"
+        "R02",
+        "R172"
       ],
       "merged_topics": [
         "地区运费/交期表",
         "截止安排",
         "异常处理"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E30"
+      ]
     },
     {
       "name": "sealeap-etsy-service-reviews",
@@ -1080,12 +1233,17 @@
       "path": "etsy/sealeap-etsy-brand-content",
       "sources": [
         "N01",
-        "DE19"
+        "DE19",
+        "WE20",
+        "WE21"
       ],
       "rule_checks": [
         "R02",
         "R154",
-        "R155"
+        "R155",
+        "R173",
+        "R174",
+        "R175"
       ],
       "merged_topics": [
         "品牌信息表",
@@ -1093,8 +1251,11 @@
         "页面承接与复盘"
       ],
       "scope": "specialist",
-      "edition_updated": "2026-12-06-operations-refresh",
-      "updated_on": "2026-12-06"
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E31"
+      ]
     },
     {
       "name": "sealeap-etsy-etsy-ads-tests",
@@ -1144,18 +1305,26 @@
       "title": "Etsy 材料库存与手作产能",
       "path": "etsy/sealeap-etsy-capacity-planning",
       "sources": [
-        "N01"
+        "N01",
+        "WE18",
+        "WE19"
       ],
       "rule_checks": [
         "R02",
-        "R25"
+        "R25",
+        "R172"
       ],
       "merged_topics": [
         "工序产能表",
         "物料/排单计划",
         "接单边界"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E30"
+      ]
     },
     {
       "name": "sealeap-ebay-sold-comps",
@@ -1210,17 +1379,25 @@
       "path": "ebay/sealeap-ebay-condition-value",
       "sources": [
         "N01",
-        "Z03"
+        "Z03",
+        "WE66"
       ],
       "rule_checks": [
-        "R07"
+        "R07",
+        "R214",
+        "R215"
       ],
       "merged_topics": [
         "成色证据表",
         "整备收益情景",
         "采购判断"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E64"
+      ]
     },
     {
       "name": "sealeap-ebay-margin-pricing",
@@ -1290,12 +1467,17 @@
       "sources": [
         "N01",
         "A06",
-        "A12"
+        "A12",
+        "WE23",
+        "WE24",
+        "WE25"
       ],
       "rule_checks": [
         "R27",
         "R36",
-        "R37"
+        "R37",
+        "R178",
+        "R179"
       ],
       "merged_topics": [
         "配送方案表",
@@ -1303,7 +1485,12 @@
         "交付证据清单",
         "国际项目与合并运费的作用范围"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E33"
+      ]
     },
     {
       "name": "sealeap-ebay-returns-diagnosis",
@@ -1312,18 +1499,26 @@
       "title": "eBay 退货与描述不符诊断",
       "path": "ebay/sealeap-ebay-returns-diagnosis",
       "sources": [
-        "N01"
+        "N01",
+        "WE66"
       ],
       "rule_checks": [
         "R07",
-        "R27"
+        "R27",
+        "R214",
+        "R215"
       ],
       "merged_topics": [
         "退货根因表",
         "贡献损失",
         "改进与沟通草稿"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E64"
+      ]
     },
     {
       "name": "sealeap-ebay-inventory-multichannel",
@@ -1332,17 +1527,24 @@
       "title": "eBay 单件库存与多渠道同步",
       "path": "ebay/sealeap-ebay-inventory-multichannel",
       "sources": [
-        "N01"
+        "N01",
+        "WE26"
       ],
       "rule_checks": [
-        "R27"
+        "R27",
+        "R180"
       ],
       "merged_topics": [
         "库存身份表",
         "同步状态机",
         "超卖测试清单"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E34"
+      ]
     },
     {
       "name": "sealeap-ebay-seller-performance",
@@ -1448,18 +1650,26 @@
       "title": "eBay Priority CPC 与关键词",
       "path": "ebay/sealeap-ebay-priority-ads",
       "sources": [
-        "N01"
+        "N01",
+        "WE63"
       ],
       "rule_checks": [
         "R05",
-        "R06"
+        "R06",
+        "R210",
+        "R211"
       ],
       "merged_topics": [
         "关键词诊断",
         "CPC区间",
         "预算/损失边界"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E61"
+      ]
     },
     {
       "name": "sealeap-ebay-ad-attribution",
@@ -1468,17 +1678,25 @@
       "title": "eBay 广告归因与账单对账",
       "path": "ebay/sealeap-ebay-ad-attribution",
       "sources": [
-        "N01"
+        "N01",
+        "WE63"
       ],
       "rule_checks": [
-        "R06"
+        "R06",
+        "R210",
+        "R211"
       ],
       "merged_topics": [
         "订单级对账",
         "归因分类",
         "差异清单"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E61"
+      ]
     },
     {
       "name": "sealeap-ebay-store-analytics",
@@ -1507,15 +1725,23 @@
       "path": "tiktokshop/sealeap-tiktokshop-trend-validation",
       "sources": [
         "N01",
-        "T01"
+        "T01",
+        "WE61"
       ],
-      "rule_checks": [],
+      "rule_checks": [
+        "R208"
+      ],
       "merged_topics": [
         "趋势证据表",
         "需求假设",
         "小批验证"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E59"
+      ]
     },
     {
       "name": "sealeap-tiktokshop-content-product-fit",
@@ -1525,10 +1751,14 @@
       "path": "tiktokshop/sealeap-tiktokshop-content-product-fit",
       "sources": [
         "N01",
-        "X03"
+        "X03",
+        "WE32",
+        "WE33"
       ],
       "rule_checks": [
-        "R113"
+        "R113",
+        "R182",
+        "R183"
       ],
       "merged_topics": [
         "演示适配矩阵",
@@ -1536,7 +1766,11 @@
         "内容验证brief"
       ],
       "scope": "specialist",
-      "updated_on": "2026-10-16"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E37"
+      ]
     },
     {
       "name": "sealeap-tiktokshop-unit-economics",
@@ -1548,7 +1782,9 @@
         "N01",
         "X03",
         "DE10",
-        "DE09"
+        "DE09",
+        "WE30",
+        "WE31"
       ],
       "rule_checks": [
         "R09",
@@ -1557,7 +1793,8 @@
         "R92",
         "R93",
         "R127",
-        "R146"
+        "R146",
+        "R181"
       ],
       "merged_topics": [
         "SKU贡献表",
@@ -1574,8 +1811,11 @@
         "network": false,
         "account_mutations": false
       },
-      "updated_on": "2026-12-06",
-      "edition_updated": "2026-12-06-operations-refresh"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E36"
+      ]
     },
     {
       "name": "sealeap-tiktokshop-listing-localization",
@@ -1585,11 +1825,13 @@
       "path": "tiktokshop/sealeap-tiktokshop-listing-localization",
       "sources": [
         "N01",
-        "X03"
+        "X03",
+        "WE54"
       ],
       "rule_checks": [
         "R113",
-        "R127"
+        "R127",
+        "R197"
       ],
       "merged_topics": [
         "商品卡改写",
@@ -1597,7 +1839,11 @@
         "待补证据"
       ],
       "scope": "specialist",
-      "updated_on": "2026-10-16"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E52"
+      ]
     },
     {
       "name": "sealeap-tiktokshop-creator-discovery",
@@ -1606,7 +1852,10 @@
       "title": "TikTok Shop 达人筛选与匹配",
       "path": "tiktokshop/sealeap-tiktokshop-creator-discovery",
       "sources": [
-        "N01"
+        "N01",
+        "WE27",
+        "WE28",
+        "WE29"
       ],
       "rule_checks": [
         "R10"
@@ -1616,7 +1865,12 @@
         "核验问题",
         "合作试验建议"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E35"
+      ]
     },
     {
       "name": "sealeap-tiktokshop-affiliate-commissions",
@@ -1646,17 +1900,32 @@
       "path": "tiktokshop/sealeap-tiktokshop-sample-operations",
       "sources": [
         "N01",
-        "X03"
+        "X03",
+        "WE27",
+        "WE28",
+        "WE29",
+        "WE30",
+        "WE31"
       ],
       "rule_checks": [
-        "R10"
+        "R10",
+        "R181",
+        "R200",
+        "R201"
       ],
       "merged_topics": [
         "寄样状态表",
         "成本台账",
         "交付验收"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E35",
+        "E36",
+        "E54"
+      ]
     },
     {
       "name": "sealeap-tiktokshop-creator-brief-rights",
@@ -1668,13 +1937,17 @@
         "N01",
         "X03",
         "A14",
-        "DE09"
+        "DE09",
+        "WE32",
+        "WE33"
       ],
       "rule_checks": [
         "R08",
         "R10",
         "R40",
-        "R145"
+        "R145",
+        "R182",
+        "R183"
       ],
       "merged_topics": [
         "合作brief",
@@ -1683,8 +1956,11 @@
         "音轨与跨平台权利补充"
       ],
       "scope": "specialist",
-      "edition_updated": "2026-12-06-operations-refresh",
-      "updated_on": "2026-12-06"
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E37"
+      ]
     },
     {
       "name": "sealeap-tiktokshop-short-video-tests",
@@ -1715,7 +1991,8 @@
         "N01",
         "X03",
         "DE10",
-        "DE09"
+        "DE09",
+        "WE34"
       ],
       "rule_checks": [
         "R146"
@@ -1726,8 +2003,11 @@
         "复盘"
       ],
       "scope": "specialist",
-      "edition_updated": "2026-12-06-operations-refresh",
-      "updated_on": "2026-12-06"
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E38"
+      ]
     },
     {
       "name": "sealeap-tiktokshop-content-calendar",
@@ -1774,13 +2054,16 @@
       "title": "TikTok Shop 履约与客服时限",
       "path": "tiktokshop/sealeap-tiktokshop-fulfillment-service",
       "sources": [
-        "N01"
+        "N01",
+        "WE55"
       ],
       "rule_checks": [
         "R28",
         "R112",
         "R115",
-        "R127"
+        "R127",
+        "R198",
+        "R199"
       ],
       "merged_topics": [
         "履约时限表",
@@ -1788,7 +2071,11 @@
         "客服草稿"
       ],
       "scope": "specialist",
-      "updated_on": "2026-10-16"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E53"
+      ]
     },
     {
       "name": "sealeap-tiktokshop-returns-feedback",
@@ -1797,12 +2084,15 @@
       "title": "TikTok Shop 退货与内容预期",
       "path": "tiktokshop/sealeap-tiktokshop-returns-feedback",
       "sources": [
-        "N01"
+        "N01",
+        "WE55"
       ],
       "rule_checks": [
         "R28",
         "R114",
-        "R134"
+        "R134",
+        "R198",
+        "R199"
       ],
       "merged_topics": [
         "退货原因矩阵",
@@ -1810,8 +2100,11 @@
         "净贡献复盘"
       ],
       "scope": "specialist",
-      "updated_on": "2026-12-06",
-      "edition_updated": "2026-12-06-operations-refresh"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E53"
+      ]
     },
     {
       "name": "sealeap-tiktokshop-promotion-margin",
@@ -1870,18 +2163,25 @@
       "path": "tiktokshop/sealeap-tiktokshop-analytics-attribution",
       "sources": [
         "N01",
-        "X03"
+        "X03",
+        "WE61"
       ],
       "rule_checks": [
         "R09",
-        "R10"
+        "R10",
+        "R208"
       ],
       "merged_topics": [
         "指标字典",
         "订单去重表",
         "归因与利润差异"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E59"
+      ]
     },
     {
       "name": "sealeap-walmart-market-demand",
@@ -1974,17 +2274,24 @@
       "path": "walmart/sealeap-walmart-catalog-identity",
       "sources": [
         "N01",
-        "BL01"
+        "BL01",
+        "WE36"
       ],
       "rule_checks": [
-        "R14"
+        "R14",
+        "R185"
       ],
       "merged_topics": [
         "身份映射",
         "目录异常",
         "提交/处理/前台回读"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E40"
+      ]
     },
     {
       "name": "sealeap-walmart-listing-quality",
@@ -2223,18 +2530,25 @@
       "title": "Walmart 广告与订单贡献对账",
       "path": "walmart/sealeap-walmart-ads-reconciliation",
       "sources": [
-        "N01"
+        "N01",
+        "WE62"
       ],
       "rule_checks": [
         "R11",
-        "R19"
+        "R19",
+        "R209"
       ],
       "merged_topics": [
         "广告到账单桥接",
         "SKU贡献",
         "差异与预算建议"
       ],
-      "scope": "specialist"
+      "scope": "specialist",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E60"
+      ]
     },
     {
       "name": "sealeap-shopify-subscription-launch-audit",
@@ -2731,12 +3045,15 @@
       "sources": [
         "ML01",
         "ML02",
-        "ML09"
+        "ML09",
+        "WE38",
+        "WE39"
       ],
       "rule_checks": [
         "R51",
         "R52",
-        "R66"
+        "R66",
+        "R187"
       ],
       "merged_topics": [
         "输入口径/证据",
@@ -2748,7 +3065,12 @@
         "情景与未知"
       ],
       "scope": "specialist",
-      "edition_added": "2026-09-27-mercadolibre"
+      "edition_added": "2026-09-27-mercadolibre",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E42"
+      ]
     },
     {
       "name": "sealeap-mercadolibre-seasonal-stock-planning",
@@ -2999,12 +3321,14 @@
       "path": "mercadolibre/sealeap-mercadolibre-fulfillment-dispatch-controls",
       "sources": [
         "ML09",
-        "ML05"
+        "ML05",
+        "WE40"
       ],
       "rule_checks": [
         "R50",
         "R63",
-        "R76"
+        "R76",
+        "R188"
       ],
       "merged_topics": [
         "订单/包裹",
@@ -3016,7 +3340,12 @@
         "下一动作"
       ],
       "scope": "specialist",
-      "edition_added": "2026-09-27-mercadolibre"
+      "edition_added": "2026-09-27-mercadolibre",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E43"
+      ]
     },
     {
       "name": "sealeap-mercadolibre-reputation-incident-triage",
@@ -3112,14 +3441,19 @@
         "ML09",
         "ML02",
         "ML01",
-        "DE12"
+        "DE12",
+        "WE37",
+        "WE38",
+        "WE39"
       ],
       "rule_checks": [
         "R66",
         "R51",
         "R65",
         "R148",
-        "R149"
+        "R149",
+        "R186",
+        "R187"
       ],
       "merged_topics": [
         "订单/交易引用",
@@ -3132,8 +3466,12 @@
       ],
       "scope": "specialist",
       "edition_added": "2026-09-27-mercadolibre",
-      "edition_updated": "2026-12-06-operations-refresh",
-      "updated_on": "2026-12-06"
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E41",
+        "E42"
+      ]
     },
     {
       "name": "sealeap-mercadolibre-ip-policy-response",
@@ -3143,12 +3481,14 @@
       "path": "mercadolibre/sealeap-mercadolibre-ip-policy-response",
       "sources": [
         "ML10",
-        "ML09"
+        "ML09",
+        "WE40"
       ],
       "rule_checks": [
         "R70",
         "R71",
-        "R75"
+        "R75",
+        "R188"
       ],
       "merged_topics": [
         "通知/刊登",
@@ -3160,7 +3500,12 @@
         "期限/结果"
       ],
       "scope": "specialist",
-      "edition_added": "2026-09-27-mercadolibre"
+      "edition_added": "2026-09-27-mercadolibre",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E43"
+      ]
     },
     {
       "name": "sealeap-mercadolibre-promotion-net-proceeds",
@@ -3386,12 +3731,15 @@
       "path": "ozon/sealeap-ozon-competitor-map",
       "sources": [
         "O02",
-        "O08"
+        "O08",
+        "WE51",
+        "WE52"
       ],
       "rule_checks": [
         "R77",
         "R80",
-        "R81"
+        "R81",
+        "R195"
       ],
       "merged_topics": [
         "建立 OZON 竞品池，判断卖家集中程度和可突破的位置"
@@ -3401,6 +3749,11 @@
       "mpstats_required": true,
       "mpstats_reports": [
         "目标 niche → Продавцы / Бренды / Товары；SKU → Похожие товары"
+      ],
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E50"
       ]
     },
     {
@@ -3570,13 +3923,17 @@
       "path": "ozon/sealeap-ozon-fulfillment-choice",
       "sources": [
         "O09",
-        "O11"
+        "O11",
+        "WE47",
+        "WE48"
       ],
       "rule_checks": [
         "R80",
         "R81",
         "R83",
-        "R131"
+        "R131",
+        "R192",
+        "R193"
       ],
       "merged_topics": [
         "依据 MPstats 需求和库存表现比较 OZON 可用履约模式"
@@ -3587,7 +3944,12 @@
       "mpstats_reports": [
         "可比 SKU → delivery_scheme / 仓库；内部商品库存及体积重量"
       ],
-      "updated_on": "2026-10-16"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E47",
+        "E48"
+      ]
     },
     {
       "name": "sealeap-ozon-keyword-map",
@@ -3598,13 +3960,16 @@
       "sources": [
         "O01",
         "O02",
-        "O08"
+        "O08",
+        "WE51",
+        "WE52"
       ],
       "rule_checks": [
         "R77",
         "R81",
         "R82",
-        "R87"
+        "R87",
+        "R195"
       ],
       "merged_topics": [
         "用 MPstats 建立 OZON 俄语关键词库和商品信息对应关系"
@@ -3614,6 +3979,11 @@
       "mpstats_required": true,
       "mpstats_reports": [
         "SKU → Запросы и позиции；niche → Запросы；Товары в поиске"
+      ],
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E50"
       ]
     },
     {
@@ -3702,13 +4072,18 @@
       "path": "ozon/sealeap-ozon-warehouse-allocation",
       "sources": [
         "O04",
-        "O11"
+        "O11",
+        "WE47",
+        "WE49",
+        "WE50"
       ],
       "rule_checks": [
         "R77",
         "R81",
         "R83",
-        "R87"
+        "R87",
+        "R192",
+        "R194"
       ],
       "merged_topics": [
         "用 MPstats 仓库与需求观察辅助 OZON 配仓方案"
@@ -3718,6 +4093,12 @@
       "mpstats_required": true,
       "mpstats_reports": [
         "外部 SKU → sales/balance/stores；内部库存与自家目的地区订单"
+      ],
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E47",
+        "E49"
       ]
     },
     {
@@ -3728,12 +4109,14 @@
       "path": "ozon/sealeap-ozon-replenishment",
       "sources": [
         "O02",
-        "O11"
+        "O11",
+        "WE48"
       ],
       "rule_checks": [
         "R80",
         "R81",
-        "R83"
+        "R83",
+        "R193"
       ],
       "merged_topics": [
         "结合 MPstats 市场趋势与内部真实库存制定 OZON 补货或清仓方案"
@@ -3743,6 +4126,11 @@
       "mpstats_required": true,
       "mpstats_reports": [
         "外部细分趋势；内部 Кабинет Ozon → Товары / История остатков"
+      ],
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E48"
       ]
     },
     {
@@ -3781,7 +4169,9 @@
       "sources": [
         "O12",
         "DE16",
-        "DE17"
+        "DE17",
+        "WE42",
+        "WE43"
       ],
       "rule_checks": [
         "R83",
@@ -3790,7 +4180,9 @@
         "R86",
         "R130",
         "R131",
-        "R151"
+        "R151",
+        "R190",
+        "R191"
       ],
       "merged_topics": [
         "核对 MPstats 内部 OZON 报表与平台结算、折扣积分及广告收费"
@@ -3801,8 +4193,11 @@
       "mpstats_reports": [
         "Кабинет Ozon → Товары / Сводка；Ozon 财务明细"
       ],
-      "updated_on": "2026-12-06",
-      "edition_updated": "2026-12-06-operations-refresh"
+      "updated_on": "2026-12-30",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E45"
+      ]
     },
     {
       "name": "sealeap-ozon-returns-quality",
@@ -3813,11 +4208,15 @@
       "sources": [
         "O06",
         "O08",
-        "O11"
+        "O11",
+        "WE42",
+        "WE43"
       ],
       "rule_checks": [
         "R81",
-        "R83"
+        "R83",
+        "R190",
+        "R191"
       ],
       "merged_topics": [
         "结合 MPstats 评论与内部订单状态诊断 OZON 退货、取消和产品问题"
@@ -3827,6 +4226,11 @@
       "mpstats_required": true,
       "mpstats_reports": [
         "MPstats 内部 Товары 的已完成/退货/取消；外部 SKU 评论"
+      ],
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E45"
       ]
     },
     {
@@ -3890,14 +4294,16 @@
       "path": "ozon/sealeap-ozon-pay-per-click-test",
       "sources": [
         "O01",
-        "O04"
+        "O04",
+        "WE53"
       ],
       "rule_checks": [
         "R81",
         "R82",
         "R84",
         "R87",
-        "R89"
+        "R89",
+        "R196"
       ],
       "merged_topics": [
         "结合 MPstats 竞争环境设计 OZON CPC 测试和亏损诊断"
@@ -3907,6 +4313,11 @@
       "mpstats_required": true,
       "mpstats_reports": [
         "MPstats 查询/排名/价格；Ozon CPC 明细及真实订单贡献"
+      ],
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E51"
       ]
     },
     {
@@ -3946,14 +4357,16 @@
         "O02",
         "DE13",
         "DE14",
-        "DE15"
+        "DE15",
+        "WE53"
       ],
       "rule_checks": [
         "R80",
         "R81",
         "R83",
         "R89",
-        "R150"
+        "R150",
+        "R196"
       ],
       "merged_topics": [
         "利用 MPstats 需求走势与商品贡献分配 OZON 广告预算"
@@ -3964,8 +4377,11 @@
       "mpstats_reports": [
         "MPstats 细分/查询趋势与内部SKU贡献；Ozon预算周期/消耗"
       ],
-      "edition_updated": "2026-12-06-operations-refresh",
-      "updated_on": "2026-12-06"
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E51"
+      ]
     },
     {
       "name": "sealeap-ozon-attribution-audit",
@@ -4074,19 +4490,26 @@
       "sources": [
         "WF06",
         "WF08",
-        "WF10"
+        "WF10",
+        "WE41"
       ],
       "rule_checks": [
         "R94",
         "R97",
         "R98",
-        "R108"
+        "R108",
+        "R189"
       ],
       "merged_topics": [
         "建立Wayfair同用途商品池，寻找可证明的规格、风格或服务差异"
       ],
       "scope": "specialist",
-      "edition_added": "2026-09-29-wayfair"
+      "edition_added": "2026-09-29-wayfair",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E44"
+      ]
     },
     {
       "name": "sealeap-wayfair-seasonal-launch",
@@ -4119,13 +4542,15 @@
       "sources": [
         "WF01",
         "WF04",
-        "WF10"
+        "WF10",
+        "WE41"
       ],
       "rule_checks": [
         "R94",
         "R96",
         "R104",
-        "R109"
+        "R109",
+        "R189"
       ],
       "merged_topics": [
         "计算Wayfair供货收入扣除折扣、Allowance、履约及货损后的贡献与投流空间"
@@ -4139,7 +4564,12 @@
         "tests": "scripts/test_wholesale_contribution.py",
         "network": false,
         "account_mutations": false
-      }
+      },
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E44"
+      ]
     },
     {
       "name": "sealeap-wayfair-professional-assortment",
@@ -4593,11 +5023,16 @@
       "mode": "operations",
       "title": "Shopify AI销售渠道可售与数据验收",
       "path": "shopify/sealeap-shopify-agentic-storefront-audit",
-      "sources": [],
+      "sources": [
+        "WE14",
+        "WE60"
+      ],
       "rule_checks": [
         "R117",
         "R118",
-        "R119"
+        "R119",
+        "R167",
+        "R207"
       ],
       "evidence_basis": "official_rules_and_model",
       "merged_topics": [
@@ -4607,7 +5042,14 @@
         "B2B排除"
       ],
       "scope": "specialist",
-      "edition_added": "2026-10-16-policy-refresh"
+      "edition_added": "2026-10-16-policy-refresh",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E27",
+        "E58"
+      ],
+      "source_role": "supplemental_scenarios"
     },
     {
       "name": "sealeap-shopify-dual-provider-reconciliation",
@@ -4632,13 +5074,21 @@
       "title": "Shopify POS 多门店采购、发票与实收核对",
       "path": "shopify/sealeap-shopify-pos-invoice-receiving",
       "sources": [
-        "DE06"
+        "DE06",
+        "WE06",
+        "WE07"
       ],
       "rule_checks": [
-        "R142"
+        "R142",
+        "R164"
       ],
       "scope": "specialist",
-      "edition_added": "2026-12-06-operations-refresh"
+      "edition_added": "2026-12-06-operations-refresh",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E22"
+      ]
     },
     {
       "name": "sealeap-walmart-final-settlement-audit",
@@ -4647,14 +5097,141 @@
       "title": "Walmart 美国站终止经营后的最终结算核对",
       "path": "walmart/sealeap-walmart-final-settlement-audit",
       "sources": [
-        "DE18"
+        "DE18",
+        "WE35"
       ],
       "rule_checks": [
         "R152",
-        "R153"
+        "R153",
+        "R184"
       ],
       "scope": "specialist",
-      "edition_added": "2026-12-06-operations-refresh"
+      "edition_added": "2026-12-06-operations-refresh",
+      "edition_updated": "2026-12-30-operations-refresh",
+      "updated_on": "2026-12-30",
+      "refresh_topics_20261230": [
+        "E39"
+      ]
+    },
+    {
+      "name": "sealeap-shopify-csv-variant-preflight",
+      "platform": "shopify",
+      "mode": "operations",
+      "title": "Shopify 商品 CSV 变体配图预检",
+      "path": "shopify/sealeap-shopify-csv-variant-preflight",
+      "sources": [
+        "WE01"
+      ],
+      "rule_checks": [
+        "R157",
+        "R158"
+      ],
+      "scope": "specialist",
+      "edition_added": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E18"
+      ]
+    },
+    {
+      "name": "sealeap-shopify-inbox-agent-review",
+      "platform": "shopify",
+      "mode": "operations",
+      "title": "Shopify Inbox 自动答复与人工接管验收",
+      "path": "shopify/sealeap-shopify-inbox-agent-review",
+      "sources": [
+        "WE13"
+      ],
+      "rule_checks": [
+        "R166"
+      ],
+      "scope": "specialist",
+      "edition_added": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E26"
+      ]
+    },
+    {
+      "name": "sealeap-shopify-ai-change-review",
+      "platform": "shopify",
+      "mode": "operations",
+      "title": "Shopify 商家侧 AI 变更验收",
+      "path": "shopify/sealeap-shopify-ai-change-review",
+      "sources": [
+        "WE16",
+        "WE17"
+      ],
+      "rule_checks": [
+        "R169",
+        "R170",
+        "R171"
+      ],
+      "scope": "specialist",
+      "edition_added": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E29"
+      ]
+    },
+    {
+      "name": "sealeap-ebay-late-delivery-appeal",
+      "platform": "ebay",
+      "mode": "operations",
+      "title": "eBay 退款后妥投与费用复核",
+      "path": "ebay/sealeap-ebay-late-delivery-appeal",
+      "sources": [
+        "WE22"
+      ],
+      "rule_checks": [
+        "R176",
+        "R177"
+      ],
+      "scope": "specialist",
+      "edition_added": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E32"
+      ]
+    },
+    {
+      "name": "sealeap-ozon-barcode-preflight",
+      "platform": "ozon",
+      "mode": "operations",
+      "title": "OZON FBO 与 FBS 条码预检",
+      "path": "ozon/sealeap-ozon-barcode-preflight",
+      "sources": [
+        "WE44",
+        "WE45",
+        "WE46"
+      ],
+      "rule_checks": [
+        "R190"
+      ],
+      "scope": "specialist",
+      "edition_added": "2026-12-30-operations-refresh",
+      "mpstats_required": true,
+      "mpstats_reports": [
+        "授权店铺商品与库存。按商品标识、仓库、履约方式及交接批次对照平台卡片和实物抽检。"
+      ],
+      "refresh_topics_20261230": [
+        "E46"
+      ]
+    },
+    {
+      "name": "sealeap-shopify-b2b-inquiry-qualification",
+      "platform": "shopify",
+      "mode": "operations",
+      "title": "Shopify 批发询盘与报价资格核对",
+      "path": "shopify/sealeap-shopify-b2b-inquiry-qualification",
+      "sources": [
+        "WE56"
+      ],
+      "rule_checks": [
+        "R202",
+        "R203"
+      ],
+      "scope": "specialist",
+      "edition_added": "2026-12-30-operations-refresh",
+      "refresh_topics_20261230": [
+        "E55"
+      ]
     }
   ]
 }

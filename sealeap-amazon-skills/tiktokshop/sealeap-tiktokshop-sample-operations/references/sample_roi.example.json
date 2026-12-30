@@ -1,0 +1,12 @@
+{
+  "currency": "USD",
+  "sunk_cost": "300",
+  "retained_margin": "6",
+  "retained": 36,
+  "pending": 20,
+  "additional_loss_per_return": 0,
+  "cash": 500,
+  "reserved": 150,
+  "promised": 70,
+  "cash_per_sample": 15
+}

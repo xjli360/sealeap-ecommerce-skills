@@ -41,3 +41,18 @@ R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计
 
 - R36：[eBay International Shipping](https://www.ebay.com/help/ship-track/ship-track-selling/ebay-international-shipping-program?id=5348)。项目资格、目的地排除、交至国内枢纽和国际段责任按当前站点核验；自发货国际选项不等于项目退出状态。
 - R37：[eBay合并运费](https://www.ebay.com/help/ship-track/ship-track-selling/ebay-combined-postage?id=4169)。区分未付款合并发票与付款后部分退款，并核立即付款、议价、鉴定等资格限制；物理合箱与财务合并分开。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE23 | Reddit，评论或回复 20–49 | 核读原帖文字，采用单帖评论数。 | 美国普通信封、标准信封与平台配送的选择 |
+| WE24 | TikTok，浏览或播放 1,000–9,999 | 核读视频作者配文，不外推未见画面。 | 美国普通信封、标准信封与平台配送的选择 |
+| WE25 | YouTube，浏览或播放 1,000–9,999 | 核读公开视频的相关字幕片段，自动字幕有误差。 | 美国普通信封、标准信封与平台配送的选择 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R178 [eBay US · Ship with eBay](https://www.ebay.com/help/selling/shipping-items/setting-shipping-options/simple-delivery?id=5575)。2026-12-29 核读官方正文。限定卖家、商品、地址与服务。核对预付标签及承运首次扫描。
+- R179 [eBay US · Standard Envelope](https://www.ebay.com/help/selling/listing-and-marketing/setting-shipping-options/ebay-standard-envelope?id=5308)。2026-12-29 核读官方正文。合格品类的专用信封有集成追踪，与普通邮票信封的证据不同。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

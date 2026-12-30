@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify 批发询盘与报价资格核对"
+  short_description: "核对采购资料和公司地点的报价资格，复算批量订单的净贡献"
+  default_prompt: "使用 $sealeap-shopify-b2b-inquiry-qualification 判断这封询盘还缺哪些采购条件，能否按该地点目录准备报价。"

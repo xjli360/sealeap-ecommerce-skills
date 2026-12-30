@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify 商品 CSV 变体配图预检"
+  short_description: "按选项、SKU 和核准图片对照待导入文件，排查错图及覆盖风险"
+  default_prompt: "使用 $sealeap-shopify-csv-variant-preflight 帮我比较这批商品 CSV 和核准图片，找出会配错变体的行。"

@@ -1,0 +1,6 @@
+{
+  "mode": "overwrite",
+  "current": "Handle,Variant SKU,Option1 Name,Option1 Value,Variant Image\npower,0050,Capacity,500 Wh,asset-5\npower,0070,Capacity,700 Wh,asset-7\n",
+  "incoming": "Handle,Variant SKU,Option1 Name,Option1 Value,Variant Image\npower,0070,Capacity,700 Wh,asset-5\npower,0050,Capacity,500 Wh,asset-7\n",
+  "approved": "Handle,Variant SKU,Option1 Name,Option1 Value,Variant Image\npower,0050,Capacity,500 Wh,asset-5\npower,0070,Capacity,700 Wh,asset-7\n"
+}

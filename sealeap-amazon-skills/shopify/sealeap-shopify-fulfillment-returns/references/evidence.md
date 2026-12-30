@@ -28,3 +28,22 @@
 R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计入互动来源数量。单次查阅不保证长期有效。
 
 许可见本Skill附带的 [MIT文本](../LICENSE)。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE02 | Shopify 社区，评论或回复 20–49 | 核读问题和可见跟帖，剔除已删占位。 | 第三方仓接单后的地址和规格修改 |
+| WE08 | Shopify 社区，评论或回复 20–49 | 核读问题和可见跟帖，剔除已删占位。 | 面单实扣和后续运费调整逐笔还原 |
+| WE15 | X，浏览或播放 1,000–9,999 | 核读公开单帖正文。 | 欧洲取件点入口与套餐排查 |
+| WE64 | 抖音，收藏 100–499 | 核读配文与相关语音转写，未逐帧核验。 | 目的国能看到商品却不能下单的检查 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R159 [Shopify · 编辑订单](https://help.shopify.com/en/manual/fulfillment/managing-orders/editing-orders)。2026-12-29 核读官方正文。按订单状态、商品、金额和外部应用核验可改范围。
+- R160 [Shopify · 第三方履约](https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/app-fulfillment)。2026-12-29 核读官方正文。取消请求待处理与已获同意分开，核对物流服务方的状态。
+- R165 [Shopify · 面单账单](https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/shipping-labels/billing-and-taxes)。2026-12-29 核读官方正文。区分购买时费率差和承运商事后调整，两类差额来源不同。
+- R168 [Shopify · 承运商取件点](https://help.shopify.com/en/manual/fulfillment/setup/delivery-methods/pickup-points)。2026-12-29 核读官方正文。按履约地点、承运商及结账路径核对。Plus 自定义应用另列。
+- R212 [Shopify · 配送区域与市场](https://help.shopify.com/en/manual/international/shipping/shipping-zones)。2026-12-29 核读官方正文。国家在运费区域内仍须有启用的市场，才能下单。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

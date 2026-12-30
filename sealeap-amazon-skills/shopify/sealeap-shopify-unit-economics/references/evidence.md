@@ -26,3 +26,18 @@
 R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计入互动来源数量。单次查阅不保证长期有效。
 
 许可见本Skill附带的 [MIT文本](../LICENSE)。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE06 | Shopify 社区，评论或回复 20–49 | 核读问题和可见跟帖，剔除已删占位。 | 多供应商变体的历史成本与补货报价 |
+| WE07 | Shopify 社区，评论或回复 20–49 | 核读问题和可见跟帖，剔除已删占位。 | 多供应商变体的历史成本与补货报价 |
+| WE08 | Shopify 社区，评论或回复 20–49 | 核读问题和可见跟帖，剔除已删占位。 | 面单实扣和后续运费调整逐笔还原 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R164 [Shopify · 利润报表](https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/profit-reports)。2026-12-29 核读官方正文。按销售时记录的成本识别哪些交易进入利润报告。
+- R165 [Shopify · 面单账单](https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/shipping-labels/billing-and-taxes)。2026-12-29 核读官方正文。区分购买时费率差和承运商事后调整，两类差额来源不同。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

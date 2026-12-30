@@ -5,6 +5,10 @@ description: Walmart 商品身份与 Feed 回读。用于GTIN/SKU/item ID、变�
 
 # Walmart 商品身份与 Feed 回读
 
+## 对应情景
+
+处理**Walmart 批量上架的失败重试与版本冲突**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 任务与输入
 
 实物标识、卖家SKU、平台item ID、商品类型、变体与处理报告。先固定站点、时间范围、币种、商品身份和用户目标。缺少决定性数据时先完成可确定部分，把未知列成验证任务。

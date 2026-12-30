@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify 商家侧 AI 变更验收"
+  short_description: "把草稿写入范围逐项对到审批和最新版本，识别越权与恢复风险"
+  default_prompt: "使用 $sealeap-shopify-ai-change-review 比较获批字段和草稿实际覆盖的对象，找出范围或版本冲突。"

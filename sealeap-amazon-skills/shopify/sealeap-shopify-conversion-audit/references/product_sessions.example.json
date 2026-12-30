@@ -1,0 +1,41 @@
+{
+  "scope": "demo-A",
+  "events": [
+    {
+      "scope": "demo-A",
+      "product": "blue",
+      "session": "s1",
+      "step": "view"
+    },
+    {
+      "scope": "demo-A",
+      "product": "blue",
+      "session": "s1",
+      "step": "cart"
+    },
+    {
+      "scope": "demo-A",
+      "product": "blue",
+      "session": "s1",
+      "step": "cart"
+    },
+    {
+      "scope": "demo-A",
+      "product": "blue",
+      "session": "s2",
+      "step": "cart"
+    },
+    {
+      "scope": "demo-A",
+      "product": "red",
+      "session": "s2",
+      "step": "view"
+    },
+    {
+      "scope": "demo-A",
+      "product": "red",
+      "session": "s3",
+      "step": "purchase"
+    }
+  ]
+}

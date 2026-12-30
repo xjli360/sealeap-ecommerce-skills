@@ -1,0 +1,22 @@
+{
+  "product": "item-1",
+  "spec": "12-pack",
+  "destination": "CA",
+  "requested_date": "2027-03-01",
+  "units": 40,
+  "moq": 25,
+  "contact_authorized": true,
+  "location_verified": true,
+  "location_ref": "site-a",
+  "price_location_ref": "site-a",
+  "catalog_checked": true,
+  "terms_checked": true,
+  "lead_time_confirmed": true,
+  "currency": "CAD",
+  "cost_currency": "CAD",
+  "net_price": 15,
+  "unit_cost": 9,
+  "batch_freight": 100,
+  "other_costs": 20,
+  "minimum": 110
+}

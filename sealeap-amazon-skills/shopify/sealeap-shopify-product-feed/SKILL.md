@@ -5,6 +5,10 @@ description: Shopify 商品Feed映射与诊断。用于Merchant Center同步、�
 
 # Shopify 商品 Feed 映射与诊断
 
+## 对应情景
+
+处理**Shopify Markets 与 Google 商品报价差异复现**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
 ## 任务与输入
 
 连接器、来源字段、实际Feed、商品诊断、变体和各市场页面。先固定站点、时间范围、币种、商品身份和用户目标。缺少决定性数据时先完成可确定部分，把未知列成验证任务。

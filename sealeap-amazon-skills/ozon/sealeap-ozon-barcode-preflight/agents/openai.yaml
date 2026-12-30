@@ -1,0 +1,4 @@
+interface:
+  display_name: "OZON FBO 与 FBS 条码预检"
+  short_description: "用 MPstats 对齐商品与实物批次，分模式核对重复条码和例外"
+  default_prompt: "使用 $sealeap-ozon-barcode-preflight 用已授权的 MPstats 清单和交仓记录检查两种模式的重复条码风险。"

@@ -5,6 +5,12 @@ description: 验收Shopify Agentic Storefronts的渠道资格、Catalog商品映
 
 # Shopify AI销售渠道可售与数据验收
 
+## 对应情景
+
+处理**Meta 商品发现与 Muse 直接结账验收**时，按[专项工作表与验收示例](references/operations-20261230.md)核对。
+
+- **分开核验 Shop 展示与直接购买**　把 Shop 展示、跳转网店、Shop 直接结账与其他代理购物入口分开。先核资格及实际终点，再判断可见但跳转是否为异常。
+
 ## 输入与范围
 
 固定商店、目标国家/币种、AI渠道、计划类型、观察时间及授权范围。收集后台Agentic与Catalog状态、商品/变体事实、数据映射、其他Feed、B2B目录及购买路径证据。没有后台访问时交付公开观察和待补字段，不猜账户资格。

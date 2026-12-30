@@ -52,3 +52,17 @@ R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计
 官方资料核对日期为 2026-12-06。
 
 - R145 [TikTok GMV Max 素材供给与授权](https://ads.tiktok.com/resources/help/article/best-practices-for-increasing-creative-supply-in-product-gmv-max?lang=en)。核读官方正文相关章节。帮助中心正文，功能按市场核验。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE32 | YouTube，浏览或播放 1,000–9,999 | 核读公开视频的相关字幕片段，自动字幕有误差。 | 美国站 AI 视频逐镜头披露与实物核验 |
+| WE33 | X，浏览或播放 10,000–99,999 | 核读公开单帖正文。 | 美国站 AI 视频逐镜头披露与实物核验 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R182 [TikTok Shop US · AI 内容](https://seller-us.tiktok.com/university/essay?knowledge_id=491489038501663&lang=en)。2026-12-29 核读官方正文。检查完全或显著 AI 生成或修改时的披露、产品真实性与误导性呈现。
+- R183 [TikTok Shop US · 内容政策](https://seller-us.tiktok.com/university/essay?knowledge_id=6837891779151617)。2026-12-29 核读官方正文。核对商品、内容和落地页真实一致。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

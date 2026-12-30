@@ -1,0 +1,810 @@
+{
+  "checked_on": "2026-12-30",
+  "basis": "按资料记录每一项官方正文或官方索引的实际核验日期，案例只支持场景和方法。",
+  "rules": [
+    {
+      "id": "R157",
+      "title": "Shopify · 覆盖导入",
+      "url": "https://help.shopify.com/en/manual/products/import-export/import-products",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "列省略、空值和选项依赖在覆盖时的后果不同。",
+      "version_note": "Shopify / 商品导入",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-csv-variant-preflight"
+      ]
+    },
+    {
+      "id": "R158",
+      "title": "Shopify · 商品 CSV",
+      "url": "https://help.shopify.com/en/manual/products/import-export/using-csv",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "核对产品标识、选项列、变体图片和其他图片列的含义。",
+      "version_note": "Shopify / 商品导入",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-csv-variant-preflight"
+      ]
+    },
+    {
+      "id": "R159",
+      "title": "Shopify · 编辑订单",
+      "url": "https://help.shopify.com/en/manual/fulfillment/managing-orders/editing-orders",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "按订单状态、商品、金额和外部应用核验可改范围。",
+      "version_note": "Shopify / 下单后履约",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-fulfillment-returns"
+      ]
+    },
+    {
+      "id": "R160",
+      "title": "Shopify · 第三方履约",
+      "url": "https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/app-fulfillment",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "取消请求待处理与已获同意分开，核对物流服务方的状态。",
+      "version_note": "Shopify / 下单后履约",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-fulfillment-returns"
+      ]
+    },
+    {
+      "id": "R161",
+      "title": "Google 商家中心 · 币种不一致",
+      "url": "https://support.google.com/merchants/answer/10897978?hl=en",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "商品源、落地页与购物流程在目标市场使用一致币种。",
+      "version_note": "Shopify × Google 购物",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-product-feed",
+        "sealeap-shopify-google-shopping"
+      ]
+    },
+    {
+      "id": "R162",
+      "title": "Google 商家中心 · 价格校验",
+      "url": "https://support.google.com/merchants/answer/12159029?hl=en-GB",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "按目标报价、抓取到的页面和标记定位价格差异。",
+      "version_note": "Shopify × Google 购物",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-product-feed",
+        "sealeap-shopify-google-shopping"
+      ]
+    },
+    {
+      "id": "R163",
+      "title": "Shopify · 弃单恢复",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "部分疑似机器人尝试不会列入弃单，仍会有漏网，核对未发送原因。",
+      "version_note": "Shopify / 转化诊断",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-checkout-recovery",
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "R164",
+      "title": "Shopify · 利润报表",
+      "url": "https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/profit-reports",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "按销售时记录的成本识别哪些交易进入利润报告。",
+      "version_note": "Shopify / 商品成本",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-unit-economics",
+        "sealeap-shopify-pos-invoice-receiving"
+      ]
+    },
+    {
+      "id": "R165",
+      "title": "Shopify · 面单账单",
+      "url": "https://help.shopify.com/en/manual/fulfillment/fulfilling-orders/shipping-labels/billing-and-taxes",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "区分购买时费率差和承运商事后调整，两类差额来源不同。",
+      "version_note": "Shopify Shipping / 退件",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-fulfillment-returns",
+        "sealeap-shopify-unit-economics"
+      ]
+    },
+    {
+      "id": "R166",
+      "title": "Shopify · Inbox 对话管理",
+      "url": "https://help.shopify.com/en/manual/inbox/conversations",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "接管可用时进入未分配队列，不可用时提供店铺联系邮箱。",
+      "version_note": "Shopify / AI 客服",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-inbox-agent-review"
+      ]
+    },
+    {
+      "id": "R167",
+      "title": "Shopify · Shop 渠道资格",
+      "url": "https://help.shopify.com/en/manual/online-sales-channels/shop/eligibility/requirements",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "仅展示并跳转网店和可以直接成交分两套条件。",
+      "version_note": "Shopify / Shop 渠道",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-store-operations",
+        "sealeap-shopify-agentic-storefront-audit"
+      ]
+    },
+    {
+      "id": "R168",
+      "title": "Shopify · 承运商取件点",
+      "url": "https://help.shopify.com/en/manual/fulfillment/setup/delivery-methods/pickup-points",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "按履约地点、承运商及结账路径核对。Plus 自定义应用另列。",
+      "version_note": "Shopify / 欧洲取件点",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-fulfillment-returns",
+        "sealeap-shopify-international-localization"
+      ]
+    },
+    {
+      "id": "R169",
+      "title": "Shopify Labs · Shell",
+      "url": "https://www.shopify.com/news/introducing-shell",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "12 月 21 日公布的实验产品。默认先形成待审草稿。",
+      "version_note": "Shopify / 商家侧 AI",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-ai-change-review"
+      ]
+    },
+    {
+      "id": "R170",
+      "title": "Shopify · Sidekick 生成的应用",
+      "url": "https://help.shopify.com/en/manual/ai-powered-tools/sidekick/generate-apps",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "生成的后台应用仍可能改买家可见数据，逐项验证权限和测试范围。",
+      "version_note": "Shopify / 商家侧 AI",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-ai-change-review"
+      ]
+    },
+    {
+      "id": "R171",
+      "title": "Shopify · 活动日志导出",
+      "url": "https://changelog.shopify.com/posts/export-your-store-activity-log-as-a-csv-file",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "12 月 11 日更新。可见范围、默认时间跨度与单次容量均影响审计结论。",
+      "version_note": "Shopify / 商家侧 AI",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-ai-change-review"
+      ]
+    },
+    {
+      "id": "R172",
+      "title": "Etsy · 预计送达日",
+      "url": "https://help.etsy.com/hc/en-us/articles/360001922768-How-to-Set-Up-Estimated-Delivery-Dates",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "区分卖家处理时间、运输预估与系统对买家的日期展示。",
+      "version_note": "Etsy / 定制与旺季交付",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-etsy-shipping-promises",
+        "sealeap-etsy-capacity-planning"
+      ]
+    },
+    {
+      "id": "R173",
+      "title": "Pinterest Predicts 2027",
+      "url": "https://newsroom.pinterest.com/news/pinterest-predicts-2027/",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "2027 年趋势信号，只能用于生成商品假设。",
+      "version_note": "Etsy × Pinterest / 选品",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-etsy-market-keywords",
+        "sealeap-etsy-brand-content"
+      ]
+    },
+    {
+      "id": "R174",
+      "title": "Pinterest · 趋势方法",
+      "url": "https://business.pinterest.com/en-us/pinterest-predicts/about/",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "搜索、视觉和互动信号不直接代表另一个市场的成交。",
+      "version_note": "Etsy × Pinterest / 选品",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-etsy-market-keywords",
+        "sealeap-etsy-brand-content"
+      ]
+    },
+    {
+      "id": "R175",
+      "title": "Etsy · Marketplace Insights",
+      "url": "https://help.etsy.com/hc/en-us/articles/35122361353239-How-Do-I-Use-Etsy-s-Marketplace-Insights-Tool",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "可查最近 30 天的搜索与刊登等数据。",
+      "version_note": "Etsy × Pinterest / 选品",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-etsy-market-keywords",
+        "sealeap-etsy-brand-content"
+      ]
+    },
+    {
+      "id": "R176",
+      "title": "eBay · 退货或未收到货裁决申诉",
+      "url": "https://www.ebay.com/help/selling/managing-returns-refunds/appeal-ebays-decision-return-missing-item-buyers?id=5123",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "平台已介入并关闭的适用案件，核结案后 30 日及新增证据。",
+      "version_note": "eBay / 未收到货争议",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ebay-late-delivery-appeal"
+      ]
+    },
+    {
+      "id": "R177",
+      "title": "eBay · 费用返还",
+      "url": "https://www.ebay.com/help/selling/selling-fees/credits?id=4128",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "检查退款类型、平台介入、可返费用项目与比例。",
+      "version_note": "eBay / 未收到货争议",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ebay-late-delivery-appeal"
+      ]
+    },
+    {
+      "id": "R178",
+      "title": "eBay US · Ship with eBay",
+      "url": "https://www.ebay.com/help/selling/shipping-items/setting-shipping-options/simple-delivery?id=5575",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "限定卖家、商品、地址与服务。核对预付标签及承运首次扫描。",
+      "version_note": "eBay US / 配送选择",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ebay-shipping-policy"
+      ]
+    },
+    {
+      "id": "R179",
+      "title": "eBay US · Standard Envelope",
+      "url": "https://www.ebay.com/help/selling/listing-and-marketing/setting-shipping-options/ebay-standard-envelope?id=5308",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "合格品类的专用信封有集成追踪，与普通邮票信封的证据不同。",
+      "version_note": "eBay US / 配送选择",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ebay-shipping-policy"
+      ]
+    },
+    {
+      "id": "R180",
+      "title": "eBay · 批量刊登字段",
+      "url": "https://pages.ebay.com/sh/reports/help/create-listings-bulk/",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "Custom label 是卖家识别实物的字段，不能当买家可见的产品凭据。",
+      "version_note": "eBay / 库存盘点",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ebay-inventory-multichannel"
+      ]
+    },
+    {
+      "id": "R181",
+      "title": "TikTok Shop US · 样品额度",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=2251207540770573",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "资格与额度单独回查，不从寄样件数推导发片或广告权限。",
+      "version_note": "TikTok Shop / 现金和样品",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-tiktokshop-sample-operations",
+        "sealeap-tiktokshop-unit-economics"
+      ]
+    },
+    {
+      "id": "R182",
+      "title": "TikTok Shop US · AI 内容",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=491489038501663&lang=en",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "检查完全或显著 AI 生成或修改时的披露、产品真实性与误导性呈现。",
+      "version_note": "TikTok Shop US / 发布前审核",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-tiktokshop-creator-brief-rights",
+        "sealeap-tiktokshop-content-product-fit"
+      ]
+    },
+    {
+      "id": "R183",
+      "title": "TikTok Shop US · 内容政策",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=6837891779151617",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "核对商品、内容和落地页真实一致。",
+      "version_note": "TikTok Shop US / 发布前审核",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-tiktokshop-creator-brief-rights",
+        "sealeap-tiktokshop-content-product-fit"
+      ]
+    },
+    {
+      "id": "R184",
+      "title": "Walmart US · 新卖家付款延迟",
+      "url": "https://marketplacelearn.walmart.com/guides/Taxes%20%26amp%3B%20payments/Payments/new-seller-payment-hold-policy?locale=en-US",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "按注册地、首单发货或交付时点、累计已收款共同判断。",
+      "version_note": "Walmart US / 新店付款",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-walmart-store-operations",
+        "sealeap-walmart-final-settlement-audit"
+      ]
+    },
+    {
+      "id": "R185",
+      "title": "Walmart US · 批量建品",
+      "url": "https://developer.walmart.com/us-marketplace/docs/bulk-item-setup-1",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "异步提交返回 feedId，需取处理报告和错误明细。",
+      "version_note": "Walmart US / Feed",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-walmart-catalog-identity"
+      ]
+    },
+    {
+      "id": "R186",
+      "title": "Mercado Livre BR · 对账报表",
+      "url": "https://vendedores.mercadolivre.com.br/nota/quais-relatorios-podem-ser-reconciliados",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_index",
+      "coverage": "按销售和按资金释放两种报告用于不同核对目的。",
+      "version_note": "Mercado Livre BR / 回款",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-mercadolibre-payment-fee-reconciliation"
+      ]
+    },
+    {
+      "id": "R187",
+      "title": "Mercado Libre MX · 代扣记录",
+      "url": "https://vendedores.mercadolibre.com.mx/nota/que-son-y-como-se-aplican-las-retenciones",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_index",
+      "coverage": "核对卖家身份、有效资料及代扣凭证，不能用社媒税率直接套账。",
+      "version_note": "Mercado Libre MX / 财务",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-mercadolibre-payment-fee-reconciliation",
+        "sealeap-mercadolibre-unit-economics"
+      ]
+    },
+    {
+      "id": "R188",
+      "title": "Mercado Libre · 限制与禁售",
+      "url": "https://global-selling.mercadolibre.com/devsite/en_us/price-discount/prohibited-and-regulated-products",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_index",
+      "coverage": "按目的地、品类与商品实际属性核验授权及文件。",
+      "version_note": "Mercado Libre / 商品合规",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-mercadolibre-ip-policy-response",
+        "sealeap-mercadolibre-fulfillment-dispatch-controls"
+      ]
+    },
+    {
+      "id": "R189",
+      "title": "Wayfair · 供货和动态零售定价",
+      "url": "https://sell.wayfair.com/",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "只能确认平台动态定价与供应商可调的供货成本，未证实划线价算法。",
+      "version_note": "Wayfair / 报价",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-wayfair-competitor-price-style",
+        "sealeap-wayfair-wholesale-economics"
+      ]
+    },
+    {
+      "id": "R190",
+      "title": "Ozon · 早期合同说明",
+      "url": "https://seller.ozon.ru/media/news/utochnenija-v-dogovore-vozmeshhenija-shtrikhkody-i-prijomka-po-fbo/",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "FBO 和 FBS 的唯一条码检查不同。丢损取价的原日期已由后续公告变更。",
+      "version_note": "Ozon / 俄罗斯适用合同 / 2027 年 1 月 1 日",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ozon-settlement-audit",
+        "sealeap-ozon-returns-quality",
+        "sealeap-ozon-barcode-preflight"
+      ]
+    },
+    {
+      "id": "R191",
+      "title": "Ozon · 丢损取价日期更正",
+      "url": "https://seller.ozon.ru/media/news/avtomatizatsija-rassylok-i-drugie-obnovlenija-v-dogovore/",
+      "checked_on": "2026-12-30",
+      "read_scope": "official_body",
+      "coverage": "明确从 12 月 28 日推迟至 1 月 1 日，并说明交入物流后被取消或未领取订单的处理。",
+      "version_note": "Ozon / 俄罗斯适用合同 / 2027 年 1 月 1 日",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ozon-settlement-audit",
+        "sealeap-ozon-returns-quality"
+      ]
+    },
+    {
+      "id": "R192",
+      "title": "Ozon · FBO 收货服务",
+      "url": "https://seller.ozon.ru/media/news/fbo-novye-uslugi-pri-prijomke-s-0102/",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "货件组成、逐件唯一 QR 登记、例外与混装分拣分别核对。",
+      "version_note": "Ozon / 俄罗斯适用合同 / 2027 年 2 月 1 日",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ozon-fulfillment-choice",
+        "sealeap-ozon-warehouse-allocation"
+      ]
+    },
+    {
+      "id": "R193",
+      "title": "Ozon · FBS 周末预订",
+      "url": "https://seller.ozon.ru/media/news/fbs-nachnjom-delat-predzakazy-na-vykhodnye/",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "试点资格、取货点留存和平台取消预订单的流程。",
+      "version_note": "Ozon / 12 月 17 日起部分商家",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ozon-fulfillment-choice",
+        "sealeap-ozon-replenishment"
+      ]
+    },
+    {
+      "id": "R194",
+      "title": "Ozon · 乌法和奥伦堡仓群",
+      "url": "https://seller.ozon.ru/media/news/ufa-i-orenburg-stanut-odnim-klasterom/",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "仓群合并、申请日差别、旧费率锁定和后续城市划转。",
+      "version_note": "Ozon / 12 月 24 日及 2027 年 2 月 9 日",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ozon-warehouse-allocation"
+      ]
+    },
+    {
+      "id": "R195",
+      "title": "Ozon · Premium Pro 对手查询",
+      "url": "https://seller.ozon.ru/media/news/izuchajte-poiskovuju-statistiku-konkurentov-s-premium-pro/",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "卖家层面的热门搜索与订单数据，不能归到指定商品。",
+      "version_note": "Ozon / Premium Pro",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ozon-keyword-map",
+        "sealeap-ozon-competitor-map"
+      ]
+    },
+    {
+      "id": "R196",
+      "title": "Ozon · 点击付费预算计算器",
+      "url": "https://seller.ozon.ru/media/news/podberite-bjudzhet-kampanii-v-kalkuljatore/",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "搜索、自动策略、已稳定运行超过一天。展示七天预测区间。",
+      "version_note": "Ozon / CPC 自动策略",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ozon-budget-pacing",
+        "sealeap-ozon-pay-per-click-test"
+      ]
+    },
+    {
+      "id": "R197",
+      "title": "TikTok Shop UK · 12 月卖家月报",
+      "url": "https://seller-uk.tiktok.com/university/essay?knowledge_id=272049231120150&lang=en-GB",
+      "checked_on": "2026-12-30",
+      "read_scope": "official_body",
+      "coverage": "12 月章节列出钝刃餐具及剑形玩具、收藏品。下方历史月份不能并作本次变更。",
+      "version_note": "TikTok Shop UK / 2027 年 1 月 1 日",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-tiktokshop-listing-localization",
+        "sealeap-tiktokshop-store-operations"
+      ]
+    },
+    {
+      "id": "R198",
+      "title": "TikTok Shop VN · 最新动态",
+      "url": "https://seller-vn.tiktok.com/university/course?content_id=4242906912278289&lang=en&learning_id=1534569199585041",
+      "checked_on": "2026-12-30",
+      "read_scope": "official_body",
+      "coverage": "拟于 2027 年 1 月 4 日加强处理客服沟通违规，原有行为要求不变。",
+      "version_note": "TikTok Shop VN / 计划 2027 年 1 月 4 日",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-tiktokshop-fulfillment-service",
+        "sealeap-tiktokshop-returns-feedback"
+      ]
+    },
+    {
+      "id": "R199",
+      "title": "TikTok Shop VN · 客服沟通规范",
+      "url": "https://seller-vn.tiktok.com/university/essay?identity=1&knowledge_id=6491375802648327&role=1",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "核对误导承诺、施压改评、违规导流和售后沟通。",
+      "version_note": "TikTok Shop VN / 计划 2027 年 1 月 4 日",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-tiktokshop-fulfillment-service",
+        "sealeap-tiktokshop-returns-feedback"
+      ]
+    },
+    {
+      "id": "R200",
+      "title": "TikTok Shop US · 样品指南",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=10016509&lang=en",
+      "checked_on": "2026-12-30",
+      "read_scope": "official_body",
+      "coverage": "明确新要求出现前的订单仍按原条款。新路径核对 14 天发布和 54 天销量阶段。",
+      "version_note": "TikTok Shop US / 达人样品",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-tiktokshop-sample-operations"
+      ]
+    },
+    {
+      "id": "R201",
+      "title": "TikTok Shop US · 可退样品条款",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=1204142761330474",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "另一份条款展示 120 天规则。必须核对具体订单版本，不可混用。",
+      "version_note": "TikTok Shop US / 达人样品",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-tiktokshop-sample-operations"
+      ]
+    },
+    {
+      "id": "R202",
+      "title": "Shopify · B2B 公司访问申请",
+      "url": "https://help.shopify.com/en/manual/b2b/companies-and-customers/company-account-requests",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "表单会创建公司、地点和联系人，不能靠申请将客户自动加入既有公司。",
+      "version_note": "Shopify B2B / 询盘到报价",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-b2b-inquiry-qualification"
+      ]
+    },
+    {
+      "id": "R203",
+      "title": "Shopify · B2B 草稿订单",
+      "url": "https://help.shopify.com/en/manual/b2b/checkout-and-orders/draft-orders",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "公司地点关联价格、付款条件和结账设置，按实际权限复核。",
+      "version_note": "Shopify B2B / 询盘到报价",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-b2b-inquiry-qualification"
+      ]
+    },
+    {
+      "id": "R204",
+      "title": "Shopify · 12 月 22 日新商品会话报表",
+      "url": "https://changelog.shopify.com/posts/see-how-shoppers-interact-with-each-product-in-shopify-analytics",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "四种报表和产品维度。允许跳过商品页加购，按产品逐步去重，不宜全店直接相加。",
+      "version_note": "Shopify / 12 月 22 日商品会话报表",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "R205",
+      "title": "Shopify · 12 月 8 日会话统计更新",
+      "url": "https://changelog.shopify.com/posts/analytics-can-now-count-sessions-that-browser-tracking-misses",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "Detected 与 Not detected 可区分。默认报表、营销报表和新建报表使用的筛选条件可能不同。",
+      "version_note": "Shopify / 12 月 8 日统计更新",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-checkout-recovery",
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "R206",
+      "title": "Shopify · 机器人筛选",
+      "url": "https://help.shopify.com/en/manual/intro-to-shopify/bots/bot-filtering",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "机器人分类与浏览器是否运行追踪是两个不同维度。",
+      "version_note": "Shopify / 12 月 8 日统计更新",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-checkout-recovery",
+        "sealeap-shopify-conversion-audit"
+      ]
+    },
+    {
+      "id": "R207",
+      "title": "Shopify · Meta 销售渠道",
+      "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/meta",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "Catalog 发现、广告商品同步、地区开放和允许 AI 结账分别核验。",
+      "version_note": "Shopify × Meta / Muse",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-agentic-storefront-audit"
+      ]
+    },
+    {
+      "id": "R208",
+      "title": "TikTok Shop US · 品牌监测",
+      "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=3527360634537741&lang=en",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "说明面向美国本地商家。品牌搜索展示可包含不使用品牌名的查询，品牌内容观看也可能来自未挂车内容。",
+      "version_note": "TikTok Shop / 品牌衡量",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-tiktokshop-analytics-attribution",
+        "sealeap-tiktokshop-trend-validation"
+      ]
+    },
+    {
+      "id": "R209",
+      "title": "Walmart Connect · 创作者广告试点",
+      "url": "https://www.walmartconnect.com/resources/articles/2026/walmart-connect-walmart-creator-announcement",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "付费推广由 Walmart Connect 管理，试点有特定合作方，不能推断所有卖家可自助启用。",
+      "version_note": "Walmart Connect / 美国受邀试点",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-walmart-ads-reconciliation"
+      ]
+    },
+    {
+      "id": "R210",
+      "title": "eBay UK · Priority",
+      "url": "https://www.ebay.co.uk/help/selling/ebay-advertising/promoted-listings/priority-campaign-strategy?id=5299",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "按点击计费的推广策略须单列预算和费用。",
+      "version_note": "eBay UK / 付费点击",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ebay-priority-ads",
+        "sealeap-ebay-ad-attribution"
+      ]
+    },
+    {
+      "id": "R211",
+      "title": "eBay UK · 推广策略",
+      "url": "https://www.ebay.co.uk/help/selling/listings/promoted-listings?id=5295",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "General 的成交收费与 Priority 的点击收费不能混用。",
+      "version_note": "eBay UK / 付费点击",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ebay-priority-ads",
+        "sealeap-ebay-ad-attribution"
+      ]
+    },
+    {
+      "id": "R212",
+      "title": "Shopify · 配送区域与市场",
+      "url": "https://help.shopify.com/en/manual/international/shipping/shipping-zones",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "国家在运费区域内仍须有启用的市场，才能下单。",
+      "version_note": "Shopify Markets / 配送可达",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-shopify-fulfillment-returns",
+        "sealeap-shopify-international-localization"
+      ]
+    },
+    {
+      "id": "R213",
+      "title": "Etsy · 优惠和促销设置",
+      "url": "https://help.etsy.com/hc/en-us/articles/115014260108-How-to-Set-Up-Sales-and-Discounts-for-Your-Shop",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "设置门槛的 Sale 与可选指定商品的活动范围不同，折扣码和定向优惠仍需分别测试。",
+      "version_note": "Etsy / 定制与定价",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-etsy-custom-orders",
+        "sealeap-etsy-pricing-capacity"
+      ]
+    },
+    {
+      "id": "R214",
+      "title": "eBay · 退货请求",
+      "url": "https://www.ebay.com/help/selling/listings/using-condition-ratings?id=4115",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "卖家不接受改变心意的退货时，仍须区分描述不符、寄错和损坏等情况。",
+      "version_note": "eBay / 二手成色",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ebay-returns-diagnosis",
+        "sealeap-ebay-condition-value"
+      ]
+    },
+    {
+      "id": "R215",
+      "title": "eBay · 买家保障",
+      "url": "https://www.ebay.com/help/policies/ebay/ebay?id=4210",
+      "checked_on": "2026-12-29",
+      "read_scope": "official_body",
+      "coverage": "核查受保交易、例外、商品描述和案件证据。",
+      "version_note": "eBay / 二手成色",
+      "limitations": "核实目标地区、账号入口及实际生效版本。说明不证明本店具备资格。",
+      "used_by": [
+        "sealeap-ebay-returns-diagnosis",
+        "sealeap-ebay-condition-value"
+      ]
+    }
+  ]
+}

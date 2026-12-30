@@ -24,3 +24,17 @@
 - R131：[OZON哈萨克站FBO临时仓储线索](https://seller.ozon.kz/media/news/fbo-pro-razmeshenie-bez-platy/?__rr=1)。读取范围：官方索引可见内容，完整条款待核。
 
 本轮补充 R 与 M，不增加个人来源或互动证据；详细适用范围和验收分支见 [FBO优惠与入仓批次资格](policy-20261016.md)。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE47 | Telegram，浏览或播放 1,000–9,999 | 核读俄文频道公开消息，量级取页面显示。 | FBO 每包装单元的收货条件和 QR 方案 |
+| WE48 | Telegram，浏览或播放 1,000–9,999 | 核读俄文频道公开消息，量级取页面显示。 | FBS 周末预订取消后的实物归属 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R192 [Ozon · FBO 收货服务](https://seller.ozon.ru/media/news/fbo-novye-uslugi-pri-prijomke-s-0102/)。2026-12-29 核读官方正文。货件组成、逐件唯一 QR 登记、例外与混装分拣分别核对。
+- R193 [Ozon · FBS 周末预订](https://seller.ozon.ru/media/news/fbs-nachnjom-delat-predzakazy-na-vykhodnye/)。2026-12-29 核读官方正文。试点资格、取货点留存和平台取消预订单的流程。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

@@ -34,3 +34,16 @@ R01–R18于2026-09-23查阅，R19–R29于2026-09-24查阅；规则文档不计
 - R116：[Google Content API退役与迁移](https://developers.google.com/shopping-content/guides/deprecation-and-sunset)。读取范围：官方正文相关章节。
 
 本轮补充 R 与 M，不增加个人来源或互动证据；详细适用范围和验收分支见 [Google商品接口退役排错](policy-20261016.md)。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE03 | Shopify 社区，评论或回复 20–49 | 核读问题和可见跟帖，剔除已删占位。 | Shopify Markets 与 Google 商品报价差异复现 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R161 [Google 商家中心 · 币种不一致](https://support.google.com/merchants/answer/10897978?hl=en)。2026-12-29 核读官方正文。商品源、落地页与购物流程在目标市场使用一致币种。
+- R162 [Google 商家中心 · 价格校验](https://support.google.com/merchants/answer/12159029?hl=en-GB)。2026-12-29 核读官方正文。按目标报价、抓取到的页面和标记定位价格差异。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。

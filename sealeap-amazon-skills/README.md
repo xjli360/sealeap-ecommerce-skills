@@ -1,8 +1,10 @@
 # SeaLeap 八平台技能目录
 
-198个可独立复制的Skill；综合入口用于多环节评审，专项入口用于明确任务。
+204 个可独立复制的 Skill。综合入口用于多环节评审，专项入口用于明确任务。
 
-## shopify · 30 Skills
+[2026 年 12 月 30 日更新清单](RESEARCH-REFRESH-20261230.md)
+
+## shopify · 34 Skills
 
 | Skill | 方向 | 定位 |
 | --- | --- | --- |
@@ -36,6 +38,10 @@
 | [Shopify AI销售渠道可售与数据验收](shopify/sealeap-shopify-agentic-storefront-audit/SKILL.md) | 运营 | 专项任务 |
 | [Shopify 双支付处理商订单与打款对账](shopify/sealeap-shopify-dual-provider-reconciliation/SKILL.md) | 运营 | 专项任务 |
 | [Shopify POS 多门店采购、发票与实收核对](shopify/sealeap-shopify-pos-invoice-receiving/SKILL.md) | 运营 | 专项任务 |
+| [Shopify 商品 CSV 变体配图预检](shopify/sealeap-shopify-csv-variant-preflight/SKILL.md) | 运营 | 专项任务 |
+| [Shopify Inbox 自动答复与人工接管验收](shopify/sealeap-shopify-inbox-agent-review/SKILL.md) | 运营 | 专项任务 |
+| [Shopify 商家侧 AI 变更验收](shopify/sealeap-shopify-ai-change-review/SKILL.md) | 运营 | 专项任务 |
+| [Shopify 批发询盘与报价资格核对](shopify/sealeap-shopify-b2b-inquiry-qualification/SKILL.md) | 运营 | 专项任务 |
 
 ## etsy · 23 Skills
 
@@ -65,7 +71,7 @@
 | [Etsy 休店与恢复接单验收](etsy/sealeap-etsy-vacation-restart/SKILL.md) | 运营 | 专项任务 |
 | [Etsy Share & Save 资格与费用对账](etsy/sealeap-etsy-share-save-reconciliation/SKILL.md) | 运营 | 专项任务 |
 
-## ebay · 23 Skills
+## ebay · 24 Skills
 
 | Skill | 方向 | 定位 |
 | --- | --- | --- |
@@ -92,6 +98,7 @@
 | [eBay 国际配送范围与政策变更](ebay/sealeap-ebay-international-shipping-controls/SKILL.md) | 运营 | 专项任务 |
 | [eBay 合并运费与购物篮验收](ebay/sealeap-ebay-combined-shipping-audit/SKILL.md) | 运营 | 专项任务 |
 | [eBay Time Away 与休假履约准备](ebay/sealeap-ebay-time-away-readiness/SKILL.md) | 运营 | 专项任务 |
+| [eBay 退款后妥投与费用复核](ebay/sealeap-ebay-late-delivery-appeal/SKILL.md) | 运营 | 专项任务 |
 
 ## tiktokshop · 22 Skills
 
@@ -182,7 +189,7 @@
 
 每个目录保留MIT许可与全部本地参考。[美客多新增](RESEARCH-MERCADOLIBRE-20260927.md) · [此前补充](RESEARCH-EXTRA-20260924.md) · [研究边界](RESEARCH.md) · [验证](VALIDATION.md)。
 
-## ozon · 26 Skills · MPstats 必需
+## ozon · 27 Skills · MPstats 必需
 
 每包自带MPstats接入约定；先用数据验收入口，再按任务选择。
 
@@ -214,6 +221,7 @@
 | [OZON 预算节奏与商品分配](ozon/sealeap-ozon-budget-pacing/SKILL.md) | 广告 | MPstats专项 |
 | [OZON 站内外广告归因与去重](ozon/sealeap-ozon-attribution-audit/SKILL.md) | 广告 | MPstats专项 |
 | [OZON 广告增量与市场对照实验](ozon/sealeap-ozon-incrementality/SKILL.md) | 广告 | MPstats专项 |
+| [OZON FBO 与 FBS 条码预检](ozon/sealeap-ozon-barcode-preflight/SKILL.md) | 运营 | 专项任务 |
 
 [OZON来源、规则与验证边界](RESEARCH-OZON-20260927.md)
 

@@ -39,3 +39,18 @@
 - R148 [美客多阿根廷 Mi Página](https://vendedores.mercadolibre.com.ar/nota/disena-tu-pagina-dentro-de-mercado-libre?suScope=prod)。可见官方索引摘录。官方索引；具体定价和启停需账户核验。
 
 - R149 [美客多阿根廷销售费用模拟器](https://developers.mercadolibre.com.ar/es_ar/comision-por-vender)。可见官方索引摘录。费用模拟受站点、物流、类目、数量等输入影响。
+
+## 2026-12-30 专项复核
+
+| 编号 | 公开渠道与单项区间 | 核读范围 | 对应任务 |
+|---|---|---|---|
+| WE37 | YouTube，浏览或播放 10,000–99,999 | 核读公开视频的相关字幕片段，自动字幕有误差。 | 巴西销售期、收费账期和资金释放三表核对 |
+| WE38 | TikTok，浏览或播放 1,000–9,999 | 核读视频作者配文，不外推未见画面。 | 墨西哥直销、转售与代扣凭证核对 |
+| WE39 | 抖音，赞 100–499 | 核读配文与相关语音转写，未逐帧核验。 | 墨西哥直销、转售与代扣凭证核对 |
+
+2026 年 12 月 29 日核对公开材料，仅用于说明问题和方法。不同平台或同源转述不得累加为业绩证据。
+
+- R186 [Mercado Livre BR · 对账报表](https://vendedores.mercadolivre.com.br/nota/quais-relatorios-podem-ser-reconciliados)。2026-12-29 核读官方帮助索引可见文字。按销售和按资金释放两种报告用于不同核对目的。
+- R187 [Mercado Libre MX · 代扣记录](https://vendedores.mercadolibre.com.mx/nota/que-son-y-como-se-aplican-las-retenciones)。2026-12-29 核读官方帮助索引可见文字。核对卖家身份、有效资料及代扣凭证，不能用社媒税率直接套账。
+
+操作前复核目标站点、条款和账户权限。离线示例不代表本店的实际费用、资格或收益。
